@@ -6,8 +6,7 @@
     "categoria": "CARGADORES",
     "imagen": "https://drive.google.com/uc?id=1oBvIBj9hq9PCwEA4OqB9fyqnclZvqEB5",
     "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
-    "stock": 10
+    "stock": 0
   },
   {
     "codigo": "452",
@@ -16,7 +15,6 @@
     "categoria": "CARGADORES",
     "imagen": "https://drive.google.com/uc?id=1oBvIBj9hq9PCwEA4OqB9fyqnclZvqEB5",
     "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
     "stock": 4
   },
   {
@@ -26,8 +24,7 @@
     "categoria": "CARGADORES",
     "imagen": "https://drive.google.com/file/d/1wUAyGhHXfY0AbB9AnuoJtH06qIRy_UNO/view?usp=drivesdk",
     "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
-    "stock": 1
+    "stock": 0
   },
   {
     "codigo": "1001",
@@ -36,8 +33,7 @@
     "categoria": "CARGADORES",
     "imagen": "https://drive.google.com/file/d/1mKKtvrom767SvEps7JdjGb6bfREjCy3N/view?usp=drivesdk",
     "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
-    "stock": 9
+    "stock": 0
   },
   {
     "codigo": "24",
@@ -46,8 +42,7 @@
     "categoria": "CARGADORES",
     "imagen": "https://drive.google.com/uc?id=1nDTkVUh6glU2oEjEITgtpKbNkVcJ7DEO",
     "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
-    "stock": 2
+    "stock": 0
   },
   {
     "codigo": "23",
@@ -56,8 +51,7 @@
     "categoria": "CARGADORES",
     "imagen": "https://drive.google.com/uc?id=1cW71loadL66DQJ33SQhQ3edkUutXtu9x",
     "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
-    "stock": 1
+    "stock": 0
   },
   {
     "codigo": "23",
@@ -66,7 +60,6 @@
     "categoria": "CARGADORES",
     "imagen": "https://drive.google.com/uc?id=1cW71loadL66DQJ33SQhQ3edkUutXtu9x",
     "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
     "stock": 2
   },
   {
@@ -76,8 +69,7 @@
     "categoria": "CARGADORES",
     "imagen": "https://drive.google.com/file/d/1XcD9InW8patiqQBA-DsbXMFz9pgmc35U/view?usp=drivesdk",
     "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
-    "stock": 2
+    "stock": 0
   },
   {
     "codigo": "138",
@@ -86,7 +78,6 @@
     "categoria": "CARGADORES",
     "imagen": "https://drive.google.com/uc?id=10_eav-lPG4bXjQDbcboheQ6Ip5OTQTU8",
     "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
     "stock": 1
   },
   {
@@ -96,7 +87,6 @@
     "categoria": "CABLES",
     "imagen": "https://drive.google.com/uc?id=1TfyIwJKlUGCrgKLQogOX8agKlEWa2lIv",
     "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
     "stock": 14
   },
   {
@@ -106,8 +96,7 @@
     "categoria": "CABLES",
     "imagen": "https://drive.google.com/file/d/1H0nrkOYPkustyHlP7n_VnSWpPDZi6QE7/view?usp=drivesdk",
     "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
-    "stock": 24
+    "stock": 0
   },
   {
     "codigo": "19",
@@ -116,7 +105,6 @@
     "categoria": "CABLES",
     "imagen": "https://drive.google.com/uc?id=1TfyIwJKlUGCrgKLQogOX8agKlEWa2lIv",
     "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
     "stock": 6
   },
   {
@@ -126,8 +114,7 @@
     "categoria": "CABLES",
     "imagen": "https://drive.google.com/uc?id=1g8TVpdlQk6sLQJIM7RyBpKqxyLIKGZRJ",
     "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
-    "stock": 8
+    "stock": 0
   },
   {
     "codigo": "17",
@@ -136,8 +123,7 @@
     "categoria": "CABLES",
     "imagen": "https://drive.google.com/uc?id=1_5I021ePLX2kftD5dsVAXLKMXI1hIpeA",
     "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
-    "stock": 1
+    "stock": 0
   },
   {
     "codigo": "1",
@@ -146,7 +132,6 @@
     "categoria": "ACCESORIOS",
     "imagen": "https://drive.google.com/uc?id=1ph9xd6lG3jxoHx313OGMhR6WKMLodk1T",
     "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
     "stock": 26
   },
   {
@@ -156,8 +141,7 @@
     "categoria": "ACCESORIOS",
     "imagen": "https://drive.google.com/file/d/1_AlJvh_V3Mlny7kzLS3MuvFcsAnDRent/view?usp=drivesdk",
     "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
-    "stock": 4
+    "stock": 0
   },
   {
     "codigo": "402",
@@ -166,8 +150,7 @@
     "categoria": "ACCESORIOS",
     "imagen": "https://lh3.googleusercontent.com/d/1ZS0UkPXaVj3mJmdyMUjBy6UtbxkNuIFr",
     "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
-    "stock": 3
+    "stock": 0
   },
   {
     "codigo": "807",
@@ -176,8 +159,7 @@
     "categoria": "AURICULARES",
     "imagen": "https://drive.google.com/file/d/1CsevWH526JHOIcns9-366MkxOwJhEETy/view?usp=drivesdk",
     "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
-    "stock": 14
+    "stock": 0
   },
   {
     "codigo": "6",
@@ -186,8 +168,7 @@
     "categoria": "AURICULARES",
     "imagen": "https://drive.google.com/uc?id=1WKIkUk6fEWewQE5L_NhiRoHw10vq0phv",
     "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
-    "stock": 2
+    "stock": 0
   },
   {
     "codigo": "8",
@@ -196,7 +177,6 @@
     "categoria": "AURICULARES",
     "imagen": "https://drive.google.com/uc?id=1D6-wSmDt8MEmGvgXAlBKdIxHe4H54S0s",
     "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
     "stock": 2
   },
   {
@@ -206,8 +186,7 @@
     "categoria": "AURICULARES",
     "imagen": "https://drive.google.com/file/d/1fvcjQj4sj4saJFeMgXClTkqrgUoz1L6s/view?usp=drivesdk",
     "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
-    "stock": 2
+    "stock": 0
   },
   {
     "codigo": "1014",
@@ -216,7 +195,6 @@
     "categoria": "PARLANTES",
     "imagen": "https://drive.google.com/file/d/13jXAOyKWrItL8Kr5wx1ytTFBjrB4qRJM/view?usp=drivesdk",
     "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
     "stock": 2
   },
   {
@@ -226,8 +204,7 @@
     "categoria": "ILUMINACION",
     "imagen": "https://drive.google.com/uc?id=1z1VE9DffmKc0A56MUKfFP8igh4EoD_f1",
     "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
-    "stock": 3
+    "stock": 0
   },
   {
     "codigo": "286",
@@ -236,7 +213,6 @@
     "categoria": "ILUMINACION",
     "imagen": "https://drive.google.com/uc?id=18dorJSqgwt2_STlTMpVxo8ROHQPSpVOr",
     "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
     "stock": 1
   },
   {
@@ -246,7 +222,6 @@
     "categoria": "ILUMINACION",
     "imagen": "https://drive.google.com/uc?id=1MHpCdm9XmFoZ9KsaG0XgtE18t3f4qKzR",
     "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
     "stock": 1
   },
   {
@@ -256,7 +231,6 @@
     "categoria": "ILUMINACION",
     "imagen": "https://drive.google.com/uc?id=1R9V23mcDN0S17xQI1gcUqGEXpjsFKrcF",
     "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
     "stock": 3
   },
   {
@@ -266,7 +240,6 @@
     "categoria": "ILUMINACION",
     "imagen": "https://drive.google.com/uc?id=1vDmNJHbXo84p3ET3Wr8APt7EFtVGLk-3",
     "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
     "stock": 1
   },
   {
@@ -276,7 +249,6 @@
     "categoria": "ILUMINACION",
     "imagen": "https://drive.google.com/uc?id=1EWo66EHn9vFoT6yowfHx4EgqHqzqZC-5",
     "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
     "stock": 1
   },
   {
@@ -286,7 +258,6 @@
     "categoria": "ILUMINACION",
     "imagen": "https://drive.google.com/uc?id=1APY3xhjvbkvu30o4ZdQlgFf_hZVEL4XY",
     "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
     "stock": 1
   },
   {
@@ -296,7 +267,6 @@
     "categoria": "JUGUETERIA",
     "imagen": "https://drive.google.com/file/d/18cSxFvjvV9e_M55Asior65UjvvpMnr7E/view?usp=drivesdk",
     "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
     "stock": 6
   },
   {
@@ -306,7 +276,6 @@
     "categoria": "JUGUETERIA",
     "imagen": "https://drive.google.com/uc?id=1AfRvknY8jNy36WCd83oStGTNjokaYiC2",
     "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
     "stock": 2
   },
   {
@@ -316,7 +285,6 @@
     "categoria": "JUGUETERIA",
     "imagen": "https://drive.google.com/uc?id=16OTTTFdwWgSyomRKAt3m1NMjnwVor-6a",
     "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
     "stock": 8
   },
   {
@@ -326,7 +294,6 @@
     "categoria": "JUGUETERIA",
     "imagen": "https://drive.google.com/uc?id=1ZF0zFDeulSrS-3xRiB6-YPybnd3xzhpC",
     "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
     "stock": 7
   },
   {
@@ -336,7 +303,6 @@
     "categoria": "JUGUETERIA",
     "imagen": "https://drive.google.com/uc?id=1RhFfCQs-WuOHJ3hOPR_OoWmKthCZ7zAR",
     "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
     "stock": 3
   },
   {
@@ -346,7 +312,6 @@
     "categoria": "LIBRERIA",
     "imagen": "https://drive.google.com/uc?id=1flf9iDka0kHZqQ1IItHRCBYjoP3n8gQ4",
     "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
     "stock": 2
   },
   {
@@ -356,7 +321,6 @@
     "categoria": "CUIDADO PERSONAL",
     "imagen": "https://drive.google.com/uc?id=1kHzXSDXwWa1vq_esoqHL8d1FURHVGdwY",
     "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
     "stock": 6
   },
   {
@@ -366,7 +330,6 @@
     "categoria": "CUIDADO PERSONAL",
     "imagen": "https://drive.google.com/uc?id=1ZShV8cAQWrcJow0Jog42bwr-clamzlmQ",
     "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
     "stock": 2
   },
   {
@@ -376,7 +339,6 @@
     "categoria": "CUIDADO PERSONAL",
     "imagen": "https://drive.google.com/uc?id=1z3IVh-zuSx2iAqgMV45S1DNeHc6yNKFs",
     "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
     "stock": 1
   },
   {
@@ -386,7 +348,6 @@
     "categoria": "TECNOLOGIA",
     "imagen": "https://drive.google.com/uc?id=1c006E6BiIX2QBqnUL0RmIeiHqrMXcfhI",
     "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
     "stock": 2
   },
   {
@@ -396,7 +357,6 @@
     "categoria": "COCINA",
     "imagen": "https://drive.google.com/uc?id=1lNc80yJIIXzjLc_HnGTiQgRyDwdSj5rk",
     "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
     "stock": 6
   },
   {
@@ -406,7 +366,6 @@
     "categoria": "HOGAR",
     "imagen": "https://drive.google.com/uc?id=1O60uoCU-2hxi3oYWZ1PtSVhH0dEzRRZq",
     "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
     "stock": 1
   },
   {
@@ -416,7 +375,6 @@
     "categoria": "HOGAR",
     "imagen": "https://drive.google.com/uc?id=1cKySAao_6rEnc_E6ymw3HjFpjteuH3tp",
     "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
     "stock": 4
   },
   {
@@ -426,7 +384,6 @@
     "categoria": "HERRAMIENTAS",
     "imagen": "https://drive.google.com/uc?id=1hdXrWTOP6JhDdOuGHN_n7zozjblhTCWW",
     "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
     "stock": 1
   }
 ]
