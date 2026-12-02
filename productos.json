@@ -1,210 +1,13 @@
 [
   {
-    "codigo": "453",
-    "nombre": "CARGADOR LEGATUS 3.4 TIPO C",
-    "precio": 4800,
-    "categoria": "CARGADORES",
-    "imagen": "https://drive.google.com/uc?id=1oBvIBj9hq9PCwEA4OqB9fyqnclZvqEB5",
-    "estado": "ULTIMOS DISPONIBLES",
-    "stock": 0
-  },
-  {
-    "codigo": "452",
-    "nombre": "CARGADOR LEGATUS 3.4 MICRO",
-    "precio": 4800,
-    "categoria": "CARGADORES",
-    "imagen": "https://drive.google.com/uc?id=1oBvIBj9hq9PCwEA4OqB9fyqnclZvqEB5",
-    "estado": "ULTIMOS DISPONIBLES",
-    "stock": 4
-  },
-  {
-    "codigo": "1694",
-    "nombre": "CARGADOR 5.0 A ROYALCELL IPHONE",
-    "precio": 6900,
-    "categoria": "CARGADORES",
-    "imagen": "https://drive.google.com/file/d/1wUAyGhHXfY0AbB9AnuoJtH06qIRy_UNO/view?usp=drivesdk",
-    "estado": "ULTIMOS DISPONIBLES",
-    "stock": 0
-  },
-  {
-    "codigo": "1001",
-    "nombre": "CARGADOR 5.0A ROYALCELL TIPO C",
-    "precio": 6900,
-    "categoria": "CARGADORES",
-    "imagen": "https://drive.google.com/file/d/1mKKtvrom767SvEps7JdjGb6bfREjCy3N/view?usp=drivesdk",
-    "estado": "ULTIMOS DISPONIBLES",
-    "stock": 0
-  },
-  {
-    "codigo": "24",
-    "nombre": "CARGADOR P/ AUTO RC 4801 IPHONE",
-    "precio": 5000,
-    "categoria": "CARGADORES",
-    "imagen": "https://drive.google.com/uc?id=1nDTkVUh6glU2oEjEITgtpKbNkVcJ7DEO",
-    "estado": "ULTIMOS DISPONIBLES",
-    "stock": 0
-  },
-  {
-    "codigo": "23",
-    "nombre": "CARGADOR P/ AUTO RC 4801 TIPO C",
-    "precio": 5000,
-    "categoria": "CARGADORES",
-    "imagen": "https://drive.google.com/uc?id=1cW71loadL66DQJ33SQhQ3edkUutXtu9x",
-    "estado": "ULTIMOS DISPONIBLES",
-    "stock": 0
-  },
-  {
-    "codigo": "23",
-    "nombre": "CARGADOR P/ AUTO RC 4801 MICRO",
-    "precio": 5000,
-    "categoria": "CARGADORES",
-    "imagen": "https://drive.google.com/uc?id=1cW71loadL66DQJ33SQhQ3edkUutXtu9x",
-    "estado": "ULTIMOS DISPONIBLES",
-    "stock": 2
-  },
-  {
-    "codigo": "978",
-    "nombre": "CARGADOR PARA AUTO LEGATUS TIPO C LC-4805",
-    "precio": 9500,
-    "categoria": "CARGADORES",
-    "imagen": "https://drive.google.com/file/d/1XcD9InW8patiqQBA-DsbXMFz9pgmc35U/view?usp=drivesdk",
-    "estado": "ULTIMOS DISPONIBLES",
-    "stock": 0
-  },
-  {
     "codigo": "138",
     "nombre": "CARGADOR DE NOTEBOOK UNIVERSAL",
     "precio": 16500,
     "categoria": "CARGADORES",
     "imagen": "https://drive.google.com/uc?id=10_eav-lPG4bXjQDbcboheQ6Ip5OTQTU8",
     "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
     "stock": 1
-  },
-  {
-    "codigo": "27",
-    "nombre": "CABLE USB LG-5008 MICRO",
-    "precio": 2400,
-    "categoria": "CABLES",
-    "imagen": "https://drive.google.com/uc?id=1TfyIwJKlUGCrgKLQogOX8agKlEWa2lIv",
-    "estado": "ULTIMOS DISPONIBLES",
-    "stock": 14
-  },
-  {
-    "codigo": "898",
-    "nombre": "CABLE USB LG-5008 TIPO C",
-    "precio": 2400,
-    "categoria": "CABLES",
-    "imagen": "https://drive.google.com/file/d/1H0nrkOYPkustyHlP7n_VnSWpPDZi6QE7/view?usp=drivesdk",
-    "estado": "ULTIMOS DISPONIBLES",
-    "stock": 0
-  },
-  {
-    "codigo": "19",
-    "nombre": "CABLE USB LG-5008 IPHONE",
-    "precio": 2400,
-    "categoria": "CABLES",
-    "imagen": "https://drive.google.com/uc?id=1TfyIwJKlUGCrgKLQogOX8agKlEWa2lIv",
-    "estado": "ULTIMOS DISPONIBLES",
-    "stock": 6
-  },
-  {
-    "codigo": "22",
-    "nombre": "CABLE AUXILIAR - RC5012",
-    "precio": 1800,
-    "categoria": "CABLES",
-    "imagen": "https://drive.google.com/uc?id=1g8TVpdlQk6sLQJIM7RyBpKqxyLIKGZRJ",
-    "estado": "ULTIMOS DISPONIBLES",
-    "stock": 0
-  },
-  {
-    "codigo": "17",
-    "nombre": "CABLE APPLE IPHONE TIPO C A C",
-    "precio": 3600,
-    "categoria": "CABLES",
-    "imagen": "https://drive.google.com/uc?id=1_5I021ePLX2kftD5dsVAXLKMXI1hIpeA",
-    "estado": "ULTIMOS DISPONIBLES",
-    "stock": 0
-  },
-  {
-    "codigo": "1",
-    "nombre": "BOLSA DE AGUA PARA CELULAR",
-    "precio": 2400,
-    "categoria": "ACCESORIOS",
-    "imagen": "https://drive.google.com/uc?id=1ph9xd6lG3jxoHx313OGMhR6WKMLodk1T",
-    "estado": "ULTIMOS DISPONIBLES",
-    "stock": 26
-  },
-  {
-    "codigo": "703",
-    "nombre": "SOPORTE P/ AUTO SUONO 0223M/ACC0002",
-    "precio": 8500,
-    "categoria": "ACCESORIOS",
-    "imagen": "https://drive.google.com/file/d/1_AlJvh_V3Mlny7kzLS3MuvFcsAnDRent/view?usp=drivesdk",
-    "estado": "ULTIMOS DISPONIBLES",
-    "stock": 0
-  },
-  {
-    "codigo": "402",
-    "nombre": "ADAPTADOR DE VIAJE",
-    "precio": 8500,
-    "categoria": "ACCESORIOS",
-    "imagen": "https://lh3.googleusercontent.com/d/1ZS0UkPXaVj3mJmdyMUjBy6UtbxkNuIFr",
-    "estado": "ULTIMOS DISPONIBLES",
-    "stock": 0
-  },
-  {
-    "codigo": "807",
-    "nombre": "AURICULAR RC RE10012",
-    "precio": 2400,
-    "categoria": "AURICULARES",
-    "imagen": "https://drive.google.com/file/d/1CsevWH526JHOIcns9-366MkxOwJhEETy/view?usp=drivesdk",
-    "estado": "ULTIMOS DISPONIBLES",
-    "stock": 0
-  },
-  {
-    "codigo": "6",
-    "nombre": "AURICULAR RC RE10013 TIPO C",
-    "precio": 4900,
-    "categoria": "AURICULARES",
-    "imagen": "https://drive.google.com/uc?id=1WKIkUk6fEWewQE5L_NhiRoHw10vq0phv",
-    "estado": "ULTIMOS DISPONIBLES",
-    "stock": 0
-  },
-  {
-    "codigo": "8",
-    "nombre": "AURICULAR VINCHA BT P47M",
-    "precio": 10000,
-    "categoria": "AURICULARES",
-    "imagen": "https://drive.google.com/uc?id=1D6-wSmDt8MEmGvgXAlBKdIxHe4H54S0s",
-    "estado": "ULTIMOS DISPONIBLES",
-    "stock": 2
-  },
-  {
-    "codigo": "809",
-    "nombre": "AURICULARES INALÁMBRICOS AIR CLIP ROYALCELL",
-    "precio": 24000,
-    "categoria": "AURICULARES",
-    "imagen": "https://drive.google.com/file/d/1fvcjQj4sj4saJFeMgXClTkqrgUoz1L6s/view?usp=drivesdk",
-    "estado": "ULTIMOS DISPONIBLES",
-    "stock": 0
-  },
-  {
-    "codigo": "1014",
-    "nombre": "PARLANTE BT FANTASTIC QUALITY 3″ GTS-1362",
-    "precio": 15000,
-    "categoria": "PARLANTES",
-    "imagen": "https://drive.google.com/file/d/13jXAOyKWrItL8Kr5wx1ytTFBjrB4qRJM/view?usp=drivesdk",
-    "estado": "ULTIMOS DISPONIBLES",
-    "stock": 2
-  },
-  {
-    "codigo": "205",
-    "nombre": "MINI LINTERNA KEYCHAIN BOLSILLO COB-150",
-    "precio": 4000,
-    "categoria": "ILUMINACION",
-    "imagen": "https://drive.google.com/uc?id=1z1VE9DffmKc0A56MUKfFP8igh4EoD_f1",
-    "estado": "ULTIMOS DISPONIBLES",
-    "stock": 0
   },
   {
     "codigo": "286",
@@ -213,6 +16,7 @@
     "categoria": "ILUMINACION",
     "imagen": "https://drive.google.com/uc?id=18dorJSqgwt2_STlTMpVxo8ROHQPSpVOr",
     "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
     "stock": 1
   },
   {
@@ -222,16 +26,8 @@
     "categoria": "ILUMINACION",
     "imagen": "https://drive.google.com/uc?id=1MHpCdm9XmFoZ9KsaG0XgtE18t3f4qKzR",
     "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
     "stock": 1
-  },
-  {
-    "codigo": "44",
-    "nombre": "LAMPARA DE SILICONA",
-    "precio": 15000,
-    "categoria": "ILUMINACION",
-    "imagen": "https://drive.google.com/uc?id=1R9V23mcDN0S17xQI1gcUqGEXpjsFKrcF",
-    "estado": "ULTIMOS DISPONIBLES",
-    "stock": 3
   },
   {
     "codigo": "56",
@@ -240,6 +36,7 @@
     "categoria": "ILUMINACION",
     "imagen": "https://drive.google.com/uc?id=1vDmNJHbXo84p3ET3Wr8APt7EFtVGLk-3",
     "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
     "stock": 1
   },
   {
@@ -249,6 +46,7 @@
     "categoria": "ILUMINACION",
     "imagen": "https://drive.google.com/uc?id=1EWo66EHn9vFoT6yowfHx4EgqHqzqZC-5",
     "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
     "stock": 1
   },
   {
@@ -258,79 +56,8 @@
     "categoria": "ILUMINACION",
     "imagen": "https://drive.google.com/uc?id=1APY3xhjvbkvu30o4ZdQlgFf_hZVEL4XY",
     "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
     "stock": 1
-  },
-  {
-    "codigo": "812",
-    "nombre": "BANDERA DE ARGENTINA 90X60 cm",
-    "precio": 3200,
-    "categoria": "JUGUETERIA",
-    "imagen": "https://drive.google.com/file/d/18cSxFvjvV9e_M55Asior65UjvvpMnr7E/view?usp=drivesdk",
-    "estado": "ULTIMOS DISPONIBLES",
-    "stock": 6
-  },
-  {
-    "codigo": "330",
-    "nombre": "PELOTA DE FUTBOL NUMERO 5 SPIDERMAN",
-    "precio": 9500,
-    "categoria": "JUGUETERIA",
-    "imagen": "https://drive.google.com/uc?id=1AfRvknY8jNy36WCd83oStGTNjokaYiC2",
-    "estado": "ULTIMOS DISPONIBLES",
-    "stock": 2
-  },
-  {
-    "codigo": "67",
-    "nombre": "PELOTA INFLABLE 50CM CHOCOLATE",
-    "precio": 3800,
-    "categoria": "JUGUETERIA",
-    "imagen": "https://drive.google.com/uc?id=16OTTTFdwWgSyomRKAt3m1NMjnwVor-6a",
-    "estado": "ULTIMOS DISPONIBLES",
-    "stock": 8
-  },
-  {
-    "codigo": "66",
-    "nombre": "SALVAVIDAS 50CM ESTAMPADO",
-    "precio": 3500,
-    "categoria": "JUGUETERIA",
-    "imagen": "https://drive.google.com/uc?id=1ZF0zFDeulSrS-3xRiB6-YPybnd3xzhpC",
-    "estado": "ULTIMOS DISPONIBLES",
-    "stock": 7
-  },
-  {
-    "codigo": "63",
-    "nombre": "MUNECA BARBIE",
-    "precio": 9500,
-    "categoria": "JUGUETERIA",
-    "imagen": "https://drive.google.com/uc?id=1RhFfCQs-WuOHJ3hOPR_OoWmKthCZ7zAR",
-    "estado": "ULTIMOS DISPONIBLES",
-    "stock": 3
-  },
-  {
-    "codigo": "606",
-    "nombre": "SET DE MARCADORES X36 DOBLE PUNTA TOUCH",
-    "precio": 13000,
-    "categoria": "LIBRERIA",
-    "imagen": "https://drive.google.com/uc?id=1flf9iDka0kHZqQ1IItHRCBYjoP3n8gQ4",
-    "estado": "ULTIMOS DISPONIBLES",
-    "stock": 2
-  },
-  {
-    "codigo": "3",
-    "nombre": "GUANTES WINDS STOPPER XY AV24063",
-    "precio": 9000,
-    "categoria": "CUIDADO PERSONAL",
-    "imagen": "https://drive.google.com/uc?id=1kHzXSDXwWa1vq_esoqHL8d1FURHVGdwY",
-    "estado": "ULTIMOS DISPONIBLES",
-    "stock": 6
-  },
-  {
-    "codigo": "15",
-    "nombre": "CEPILLO ORYX MODELADOR 3 EN 1",
-    "precio": 24000,
-    "categoria": "CUIDADO PERSONAL",
-    "imagen": "https://drive.google.com/uc?id=1ZShV8cAQWrcJow0Jog42bwr-clamzlmQ",
-    "estado": "ULTIMOS DISPONIBLES",
-    "stock": 2
   },
   {
     "codigo": "127",
@@ -339,25 +66,8 @@
     "categoria": "CUIDADO PERSONAL",
     "imagen": "https://drive.google.com/uc?id=1z3IVh-zuSx2iAqgMV45S1DNeHc6yNKFs",
     "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
     "stock": 1
-  },
-  {
-    "codigo": "37",
-    "nombre": "JOYSTICK PS4 GENERICO LISO",
-    "precio": 30000,
-    "categoria": "TECNOLOGIA",
-    "imagen": "https://drive.google.com/uc?id=1c006E6BiIX2QBqnUL0RmIeiHqrMXcfhI",
-    "estado": "ULTIMOS DISPONIBLES",
-    "stock": 2
-  },
-  {
-    "codigo": "36",
-    "nombre": "DELANTAL DE COCINA TELA TRUCKER",
-    "precio": 11000,
-    "categoria": "COCINA",
-    "imagen": "https://drive.google.com/uc?id=1lNc80yJIIXzjLc_HnGTiQgRyDwdSj5rk",
-    "estado": "ULTIMOS DISPONIBLES",
-    "stock": 6
   },
   {
     "codigo": "580",
@@ -366,16 +76,8 @@
     "categoria": "HOGAR",
     "imagen": "https://drive.google.com/uc?id=1O60uoCU-2hxi3oYWZ1PtSVhH0dEzRRZq",
     "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
     "stock": 1
-  },
-  {
-    "codigo": "45",
-    "nombre": "PILAS ORYX AA X4",
-    "precio": 2000,
-    "categoria": "HOGAR",
-    "imagen": "https://drive.google.com/uc?id=1cKySAao_6rEnc_E6ymw3HjFpjteuH3tp",
-    "estado": "ULTIMOS DISPONIBLES",
-    "stock": 4
   },
   {
     "codigo": "538",
@@ -384,6 +86,197 @@
     "categoria": "HERRAMIENTAS",
     "imagen": "https://drive.google.com/uc?id=1hdXrWTOP6JhDdOuGHN_n7zozjblhTCWW",
     "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
     "stock": 1
+  },
+  {
+    "codigo": "23",
+    "nombre": "CARGADOR P/ AUTO RC 4801 MICRO",
+    "precio": 5000,
+    "categoria": "CARGADORES",
+    "imagen": "https://drive.google.com/uc?id=1cW71loadL66DQJ33SQhQ3edkUutXtu9x",
+    "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
+    "stock": 2
+  },
+  {
+    "codigo": "8",
+    "nombre": "AURICULAR VINCHA BT P47M",
+    "precio": 10000,
+    "categoria": "AURICULARES",
+    "imagen": "https://drive.google.com/uc?id=1D6-wSmDt8MEmGvgXAlBKdIxHe4H54S0s",
+    "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
+    "stock": 2
+  },
+  {
+    "codigo": "1014",
+    "nombre": "PARLANTE BT FANTASTIC QUALITY 3″ GTS-1362",
+    "precio": 15000,
+    "categoria": "PARLANTES",
+    "imagen": "https://drive.google.com/file/d/13jXAOyKWrItL8Kr5wx1ytTFBjrB4qRJM/view?usp=drivesdk",
+    "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
+    "stock": 2
+  },
+  {
+    "codigo": "330",
+    "nombre": "PELOTA DE FUTBOL NUMERO 5 SPIDERMAN",
+    "precio": 9500,
+    "categoria": "JUGUETERIA",
+    "imagen": "https://drive.google.com/uc?id=1AfRvknY8jNy36WCd83oStGTNjokaYiC2",
+    "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
+    "stock": 2
+  },
+  {
+    "codigo": "606",
+    "nombre": "SET DE MARCADORES X36 DOBLE PUNTA TOUCH",
+    "precio": 13000,
+    "categoria": "LIBRERIA",
+    "imagen": "https://drive.google.com/uc?id=1flf9iDka0kHZqQ1IItHRCBYjoP3n8gQ4",
+    "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
+    "stock": 2
+  },
+  {
+    "codigo": "15",
+    "nombre": "CEPILLO ORYX MODELADOR 3 EN 1",
+    "precio": 24000,
+    "categoria": "CUIDADO PERSONAL",
+    "imagen": "https://drive.google.com/uc?id=1ZShV8cAQWrcJow0Jog42bwr-clamzlmQ",
+    "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
+    "stock": 2
+  },
+  {
+    "codigo": "37",
+    "nombre": "JOYSTICK PS4 GENERICO LISO",
+    "precio": 30000,
+    "categoria": "TECNOLOGIA",
+    "imagen": "https://drive.google.com/uc?id=1c006E6BiIX2QBqnUL0RmIeiHqrMXcfhI",
+    "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
+    "stock": 2
+  },
+  {
+    "codigo": "44",
+    "nombre": "LAMPARA DE SILICONA",
+    "precio": 15000,
+    "categoria": "ILUMINACION",
+    "imagen": "https://drive.google.com/uc?id=1R9V23mcDN0S17xQI1gcUqGEXpjsFKrcF",
+    "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
+    "stock": 3
+  },
+  {
+    "codigo": "63",
+    "nombre": "MUNECA BARBIE",
+    "precio": 9500,
+    "categoria": "JUGUETERIA",
+    "imagen": "https://drive.google.com/uc?id=1RhFfCQs-WuOHJ3hOPR_OoWmKthCZ7zAR",
+    "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
+    "stock": 3
+  },
+  {
+    "codigo": "452",
+    "nombre": "CARGADOR LEGATUS 3.4 MICRO",
+    "precio": 4800,
+    "categoria": "CARGADORES",
+    "imagen": "https://drive.google.com/uc?id=1oBvIBj9hq9PCwEA4OqB9fyqnclZvqEB5",
+    "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
+    "stock": 4
+  },
+  {
+    "codigo": "45",
+    "nombre": "PILAS ORYX AA X4",
+    "precio": 2000,
+    "categoria": "HOGAR",
+    "imagen": "https://drive.google.com/uc?id=1cKySAao_6rEnc_E6ymw3HjFpjteuH3tp",
+    "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
+    "stock": 4
+  },
+  {
+    "codigo": "19",
+    "nombre": "CABLE USB LG-5008 IPHONE",
+    "precio": 2400,
+    "categoria": "CABLES",
+    "imagen": "https://drive.google.com/uc?id=1TfyIwJKlUGCrgKLQogOX8agKlEWa2lIv",
+    "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
+    "stock": 6
+  },
+  {
+    "codigo": "812",
+    "nombre": "BANDERA DE ARGENTINA 90X60 cm",
+    "precio": 3200,
+    "categoria": "JUGUETERIA",
+    "imagen": "https://drive.google.com/file/d/18cSxFvjvV9e_M55Asior65UjvvpMnr7E/view?usp=drivesdk",
+    "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
+    "stock": 6
+  },
+  {
+    "codigo": "3",
+    "nombre": "GUANTES WINDS STOPPER XY AV24063",
+    "precio": 9000,
+    "categoria": "CUIDADO PERSONAL",
+    "imagen": "https://drive.google.com/uc?id=1kHzXSDXwWa1vq_esoqHL8d1FURHVGdwY",
+    "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
+    "stock": 6
+  },
+  {
+    "codigo": "36",
+    "nombre": "DELANTAL DE COCINA TELA TRUCKER",
+    "precio": 11000,
+    "categoria": "COCINA",
+    "imagen": "https://drive.google.com/uc?id=1lNc80yJIIXzjLc_HnGTiQgRyDwdSj5rk",
+    "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
+    "stock": 6
+  },
+  {
+    "codigo": "66",
+    "nombre": "SALVAVIDAS 50CM ESTAMPADO",
+    "precio": 3500,
+    "categoria": "JUGUETERIA",
+    "imagen": "https://drive.google.com/uc?id=1ZF0zFDeulSrS-3xRiB6-YPybnd3xzhpC",
+    "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
+    "stock": 7
+  },
+  {
+    "codigo": "67",
+    "nombre": "PELOTA INFLABLE 50CM CHOCOLATE",
+    "precio": 3800,
+    "categoria": "JUGUETERIA",
+    "imagen": "https://drive.google.com/uc?id=16OTTTFdwWgSyomRKAt3m1NMjnwVor-6a",
+    "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
+    "stock": 8
+  },
+  {
+    "codigo": "27",
+    "nombre": "CABLE USB LG-5008 MICRO",
+    "precio": 2400,
+    "categoria": "CABLES",
+    "imagen": "https://drive.google.com/uc?id=1TfyIwJKlUGCrgKLQogOX8agKlEWa2lIv",
+    "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
+    "stock": 14
+  },
+  {
+    "codigo": "1",
+    "nombre": "BOLSA DE AGUA PARA CELULAR",
+    "precio": 2400,
+    "categoria": "ACCESORIOS",
+    "imagen": "https://drive.google.com/uc?id=1ph9xd6lG3jxoHx313OGMhR6WKMLodk1T",
+    "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
+    "stock": 26
   }
 ]
