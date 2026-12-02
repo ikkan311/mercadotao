@@ -659,12 +659,15 @@ async function generarPDFParaImprimir() {
 
     // HEADER DE HOJA
     if (indexEnHoja === 0) {
-      const logoData = await aplanarImagenProporcional('logo.png', 55, 15);
+      const logoData = await aplanarImagenProporcional('logo.png', 55, 13);
       if (logoData) {
-        doc.addImage(logoData.data, 'JPEG', 105 - (logoData.w / 2), 4, logoData.w, logoData.h);
+        doc.addImage(logoData.data, 'JPEG', 105 - (logoData.w / 2), 3, logoData.w, logoData.h);
       }
-      doc.setFontSize(12); doc.setTextColor(39, 174, 96); doc.setFont(undefined, 'bold');
-      doc.text("20% de descuento para compras mayores a $100.000 SOLO POR ESTA SEMANA HASTA AGOTAR STOCK!!", 105, 21, { align: 'center' });
+      doc.setFontSize(10.5); doc.setTextColor(39, 174, 96); doc.setFont(undefined, 'bold');
+      doc.text([
+        "20% de descuento para compras mayores a $100.000",
+        "SOLO POR ESTA SEMANA HASTA AGOTAR STOCK!!"
+      ], 105, 19, { align: 'center', lineHeightFactor: 1.15 });
     }
 
     const col = indexEnHoja % 4;
@@ -717,7 +720,7 @@ async function generarPDFParaImprimir() {
         colorTexto = [0, 112, 192]; // Azul (#0070c0)
     } else if (p.estado.includes("ULTIMOS")) {
         colorTexto = [231, 76, 60]; // Rojo (#e74c3c)
-        textoMostrar = "ULTIMOS DISPONIBLES"; // Sin el número de stock
+        textoMostrar = `ULTIMOS DISPONIBLES (${p.stock || 0})`;
     } else if (p.estado.includes("A PEDIDO")) {
         colorTexto = [230, 126, 34]; // Naranja (#e67e22)
     }
@@ -880,47 +883,3 @@ cargar();
 </script>
 </body>
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
