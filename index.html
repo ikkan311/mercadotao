@@ -484,7 +484,7 @@ function actualizarUI() {
 
   if (totalD >= 100000) {
     totalFinal = totalD * 0.90;
-    etiquetaDescuento = ` <br><small style="color:green; font-size:0.8rem;">(10% OFF Aplicado)</small>`;
+    etiquetaDescuento = ` <br><small style="color:green; font-size:0.8rem;">(20% OFF Aplicado)</small>`;
   }
 
   document.getElementById("carrito-total").innerHTML = totalFinal.toLocaleString("es-AR") + etiquetaDescuento;
@@ -522,7 +522,7 @@ const subtotal = carrito.reduce((s, i) => s + (i.precio * i.cantidad), 0);
 
   if (subtotal >= 100000) {
     totalFinal = subtotal * 0.90;
-    detalleDescuento = `%0A*¡Descuento del 10% aplicado por superar los $100.000!*%0A`;
+    detalleDescuento = `%0A*¡Descuento del 20% aplicado por superar los $100.000!*%0A`;
   }
   
   // Guardar en Google Sheets (Enviamos el total con descuento)
@@ -608,7 +608,7 @@ function generarPDFPedidoCliente() {
     totalFinal = subtotal * 0.90;
     doc.setTextColor(39, 174, 96); // Color verde para el descuento
     doc.text(`Subtotal: $${subtotal.toLocaleString()}`, 14, doc.lastAutoTable.finalY + 10);
-    doc.text(`DESCUENTO 10%: -$${(subtotal * 0.10).toLocaleString()}`, 14, doc.lastAutoTable.finalY + 17);
+    doc.text(`DESCUENTO 20%: -$${(subtotal * 0.10).toLocaleString()}`, 14, doc.lastAutoTable.finalY + 17);
     doc.text(`TOTAL FINAL: $${totalFinal.toLocaleString()}`, 14, doc.lastAutoTable.finalY + 25);
   } else {
     doc.text(`Total del pedido: $${totalFinal.toLocaleString()}`, 14, doc.lastAutoTable.finalY + 10);
@@ -664,7 +664,7 @@ async function generarPDFParaImprimir() {
         doc.addImage(logoData.data, 'JPEG', 105 - (logoData.w / 2), 4, logoData.w, logoData.h);
       }
       doc.setFontSize(12); doc.setTextColor(39, 174, 96); doc.setFont(undefined, 'bold');
-      doc.text("10% de descuento para compras mayores a $100.000 (podes combinar los artículos)", 105, 21, { align: 'center' });
+      doc.text("20% de descuento para compras mayores a $100.000 SOLO POR ESTA SEMANA HASTA AGOTAR STOCK!!", 105, 21, { align: 'center' });
     }
 
     const col = indexEnHoja % 4;
