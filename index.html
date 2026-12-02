@@ -608,7 +608,7 @@ function generarPDFPedidoCliente() {
     totalFinal = subtotal * 0.80;
     doc.setTextColor(39, 174, 96); // Color verde para el descuento
     doc.text(`Subtotal: $${subtotal.toLocaleString()}`, 14, doc.lastAutoTable.finalY + 10);
-    doc.text(`DESCUENTO 20%: -$${(subtotal * 0.10).toLocaleString()}`, 14, doc.lastAutoTable.finalY + 17);
+    doc.text(`DESCUENTO 20%: -$${(subtotal * 0.20).toLocaleString()}`, 14, doc.lastAutoTable.finalY + 17);
     doc.text(`TOTAL FINAL: $${totalFinal.toLocaleString()}`, 14, doc.lastAutoTable.finalY + 25);
   } else {
     doc.text(`Total del pedido: $${totalFinal.toLocaleString()}`, 14, doc.lastAutoTable.finalY + 10);
