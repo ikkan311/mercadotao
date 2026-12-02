@@ -84,9 +84,9 @@
                         <p>WA: ${p.WHATSAPP}</p>
                     </div>
                     <div class="pedido-total">
-                        <span style="color: ${Number(p.TOTAL) >= 90000 ? '#16a34a' : '#16a34a'}">
+                        <span style="color: ${Number(p.TOTAL) >= 80000 ? '#16a34a' : '#16a34a'}">
     $${Number(p.TOTAL).toLocaleString()}
-    ${Number(p.TOTAL) >= 90000 ? '<br><small style="font-size:9px; color:green">DTO. APLICADO</small>' : ''}
+    ${Number(p.TOTAL) >= 80000 ? '<br><small style="font-size:9px; color:green">DTO. APLICADO</small>' : ''}
 </span>
                         <button onclick="abrirEditor('${p["ID PEDIDO"]}')" class="btn-gestionar">GESTIONAR</button>
                     </div>
@@ -148,7 +148,7 @@
     if (pedidoActual.SUBTOTAL >= 100000) {
         doc.setFontSize(9);
         doc.text(`Subtotal: $${pedidoActual.SUBTOTAL.toLocaleString()}`, 195, yFinal, { align: 'right' });
-        doc.text(`Descuento 20%: -$${(pedidoActual.SUBTOTAL * 0.10).toLocaleString()}`, 195, yFinal + 5, { align: 'right' });
+        doc.text(`Descuento 20%: -$${(pedidoActual.SUBTOTAL * 0.20).toLocaleString()}`, 195, yFinal + 5, { align: 'right' });
         yFinal += 12;
     }
     doc.setFontSize(12);
