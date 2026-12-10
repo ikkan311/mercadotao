@@ -127,8 +127,8 @@
     let etiquetaDto = "";
 
     if (total >= 100000) {
-        totalFinal = total * 0.80;
-        etiquetaDto = ` <small style="color:#16a34a; font-size:1rem;">(20% OFF)</small>`;
+        totalFinal = total * 0.90;
+        etiquetaDto = ` <small style="color:#16a34a; font-size:1rem;">(10% OFF)</small>`;
     }
 
     document.getElementById("edit-total").innerHTML = totalFinal.toLocaleString() + etiquetaDto;
@@ -148,7 +148,7 @@
     if (pedidoActual.SUBTOTAL >= 100000) {
         doc.setFontSize(9);
         doc.text(`Subtotal: $${pedidoActual.SUBTOTAL.toLocaleString()}`, 195, yFinal, { align: 'right' });
-        doc.text(`Descuento 20%: -$${(pedidoActual.SUBTOTAL * 0.20).toLocaleString()}`, 195, yFinal + 5, { align: 'right' });
+        doc.text(`Descuento 10%: -$${(pedidoActual.SUBTOTAL * 0.10).toLocaleString()}`, 195, yFinal + 5, { align: 'right' });
         yFinal += 12;
     }
     doc.setFontSize(12);
