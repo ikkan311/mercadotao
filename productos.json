@@ -2,11 +2,32 @@
   {
     "codigo": "452",
     "nombre": "CARGADOR LEGATUS 3.4 MICRO",
-    "precio": 4800,
+    "precio": 4700,
     "categoria": "CARGADORES",
     "imagen": "https://drive.google.com/uc?id=1oBvIBj9hq9PCwEA4OqB9fyqnclZvqEB5",
     "estado": "ULTIMOS DISPONIBLES",
-    "stock": 4
+    "estadoCodigo": 2,
+    "stock": 3
+  },
+  {
+    "codigo": "1001",
+    "nombre": "CARGADOR 5.0A ROYALCELL TIPO C",
+    "precio": 6900,
+    "categoria": "CARGADORES",
+    "imagen": "https://drive.google.com/file/d/1mKKtvrom767SvEps7JdjGb6bfREjCy3N/view?usp=drivesdk",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
+  },
+  {
+    "codigo": "1721",
+    "nombre": "CARGADOR ROYALCELL 20W C A C",
+    "precio": 8500,
+    "categoria": "CARGADORES",
+    "imagen": "https://drive.google.com/file/d/1DkmCP9Sw5OAl9W-UuRdh-I2PV0eTmXA5/view?usp=drivesdk",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
   },
   {
     "codigo": "23",
@@ -15,7 +36,38 @@
     "categoria": "CARGADORES",
     "imagen": "https://drive.google.com/uc?id=1cW71loadL66DQJ33SQhQ3edkUutXtu9x",
     "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
     "stock": 2
+  },
+  {
+    "codigo": "446",
+    "nombre": "CARGADOR RÁPIDO PARA AUTO 38W ROYALCELL",
+    "precio": 14000,
+    "categoria": "CARGADORES",
+    "imagen": "https://drive.google.com/uc?id=1PqOvGw__6-w6G1HDLiL_OkhyIu3UzTL4",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
+  },
+  {
+    "codigo": "1737",
+    "nombre": "CARGADOR RAPIDO PARA AUTO 66W 4 EN 1",
+    "precio": 28000,
+    "categoria": "CARGADORES",
+    "imagen": "https://drive.google.com/file/d/15G_Cv4SgL1gT3DFHoZ1IrAhYnX1JkaQv/view?usp=drivesdk",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
+  },
+  {
+    "codigo": "977",
+    "nombre": "CARGADOR P/MOTO CON USB PP716KA",
+    "precio": 10700,
+    "categoria": "CARGADORES",
+    "imagen": "https://drive.google.com/file/d/13mw1bbmXMWkC423C1qqM2tTksL7_hFJQ/view?usp=drivesdk",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
   },
   {
     "codigo": "138",
@@ -24,7 +76,18 @@
     "categoria": "CARGADORES",
     "imagen": "https://drive.google.com/uc?id=10_eav-lPG4bXjQDbcboheQ6Ip5OTQTU8",
     "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
     "stock": 1
+  },
+  {
+    "codigo": "1006",
+    "nombre": "POWERBANK 1000 mAh LEGATUS",
+    "precio": 35000,
+    "categoria": "CARGADORES",
+    "imagen": "https://drive.google.com/file/d/1E8eA8vtGXhPDSo3-EqTCFDSn4XItZv_w/view?usp=drivesdk",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
   },
   {
     "codigo": "27",
@@ -33,33 +96,57 @@
     "categoria": "CABLES",
     "imagen": "https://drive.google.com/uc?id=1TfyIwJKlUGCrgKLQogOX8agKlEWa2lIv",
     "estado": "ULTIMOS DISPONIBLES",
-    "stock": 14
+    "estadoCodigo": 2,
+    "stock": 15
   },
   {
-    "codigo": "19",
-    "nombre": "CABLE USB LG-5008 IPHONE",
-    "precio": 2400,
+    "codigo": "898",
+    "nombre": "CABLE USB LG-5006 TIPO C",
+    "precio": 2600,
     "categoria": "CABLES",
-    "imagen": "https://drive.google.com/uc?id=1TfyIwJKlUGCrgKLQogOX8agKlEWa2lIv",
-    "estado": "ULTIMOS DISPONIBLES",
-    "stock": 6
+    "imagen": "https://drive.google.com/file/d/1H0nrkOYPkustyHlP7n_VnSWpPDZi6QE7/view?usp=drivesdk",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
+  },
+  {
+    "codigo": "22",
+    "nombre": "CABLE AUXILIAR SUELTO",
+    "precio": 1500,
+    "categoria": "CABLES",
+    "imagen": "https://drive.google.com/uc?id=1g8TVpdlQk6sLQJIM7RyBpKqxyLIKGZRJ",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
+  },
+  {
+    "codigo": "17",
+    "nombre": "CABLE APPLE IPHONE TIPO C A C",
+    "precio": 3600,
+    "categoria": "CABLES",
+    "imagen": "https://drive.google.com/uc?id=1_5I021ePLX2kftD5dsVAXLKMXI1hIpeA",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
   },
   {
     "codigo": "1",
     "nombre": "BOLSA DE AGUA PARA CELULAR",
-    "precio": 2400,
+    "precio": 2500,
     "categoria": "ACCESORIOS",
     "imagen": "https://drive.google.com/uc?id=1ph9xd6lG3jxoHx313OGMhR6WKMLodk1T",
     "estado": "ULTIMOS DISPONIBLES",
-    "stock": 26
+    "estadoCodigo": 2,
+    "stock": 21
   },
   {
-    "codigo": "8",
-    "nombre": "AURICULAR VINCHA BT P47M",
-    "precio": 10000,
-    "categoria": "AURICULARES",
-    "imagen": "https://drive.google.com/uc?id=1D6-wSmDt8MEmGvgXAlBKdIxHe4H54S0s",
-    "estado": "ULTIMOS DISPONIBLES",
+    "codigo": "402",
+    "nombre": "ADAPTADOR DE VIAJE",
+    "precio": 8500,
+    "categoria": "ACCESORIOS",
+    "imagen": "https://lh3.googleusercontent.com/d/1ZS0UkPXaVj3mJmdyMUjBy6UtbxkNuIFr",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
     "stock": 0
   },
   {
@@ -69,7 +156,38 @@
     "categoria": "PARLANTES",
     "imagen": "https://drive.google.com/file/d/13jXAOyKWrItL8Kr5wx1ytTFBjrB4qRJM/view?usp=drivesdk",
     "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
     "stock": 2
+  },
+  {
+    "codigo": "1728",
+    "nombre": "PARLANTE PARTY BEAT 6,5″ + 2X3″ ROYALCELL",
+    "precio": 105000,
+    "categoria": "PARLANTES",
+    "imagen": "https://drive.google.com/file/d/1WwpkafcCr7G8jNdjLo3rpTYhkeQNUGvg/view?usp=drivesdk",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
+  },
+  {
+    "codigo": "621",
+    "nombre": "PARLANTE JUPITER 12″",
+    "precio": 185000,
+    "categoria": "PARLANTES",
+    "imagen": "https://drive.google.com/uc?id=1fqshzKWtEslDhaGKewMg82sUVAmPwyih",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
+  },
+  {
+    "codigo": "842",
+    "nombre": "LUZ PARA BICI RECARGABLE BLANCA/ROJA",
+    "precio": 3500,
+    "categoria": "ILUMINACION",
+    "imagen": "https://drive.google.com/file/d/1J2dczvP63zXKU0RyTNxNFd4K0IZGCS1H/view?usp=drivesdk",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
   },
   {
     "codigo": "286",
@@ -78,33 +196,17 @@
     "categoria": "ILUMINACION",
     "imagen": "https://drive.google.com/uc?id=18dorJSqgwt2_STlTMpVxo8ROHQPSpVOr",
     "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
     "stock": 1
   },
   {
-    "codigo": "291",
-    "nombre": "LAMPARA LED MU350",
-    "precio": 8500,
+    "codigo": "995",
+    "nombre": "LAMPARA FAROL PORTATIL RECARGABLE K20",
+    "precio": 14500,
     "categoria": "ILUMINACION",
-    "imagen": "https://drive.google.com/uc?id=1MHpCdm9XmFoZ9KsaG0XgtE18t3f4qKzR",
-    "estado": "ULTIMOS DISPONIBLES",
-    "stock": 1
-  },
-  {
-    "codigo": "44",
-    "nombre": "LAMPARA DE SILICONA",
-    "precio": 15000,
-    "categoria": "ILUMINACION",
-    "imagen": "https://drive.google.com/uc?id=1R9V23mcDN0S17xQI1gcUqGEXpjsFKrcF",
-    "estado": "ULTIMOS DISPONIBLES",
-    "stock": 1
-  },
-  {
-    "codigo": "56",
-    "nombre": "LAMPARA DE ESCRITORIO TÁCTIL",
-    "precio": 18000,
-    "categoria": "ILUMINACION",
-    "imagen": "https://drive.google.com/uc?id=1vDmNJHbXo84p3ET3Wr8APt7EFtVGLk-3",
-    "estado": "ULTIMOS DISPONIBLES",
+    "imagen": "https://drive.google.com/file/d/1ipLU2Z_RjapVxR3THJ8SOr_84FKA74wO/view?usp=drivesdk",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
     "stock": 0
   },
   {
@@ -114,7 +216,58 @@
     "categoria": "ILUMINACION",
     "imagen": "https://drive.google.com/uc?id=1EWo66EHn9vFoT6yowfHx4EgqHqzqZC-5",
     "estado": "ULTIMOS DISPONIBLES",
-    "stock": 1
+    "estadoCodigo": 2,
+    "stock": 2
+  },
+  {
+    "codigo": "1290",
+    "nombre": "HUMIDIFICADOR SATURNO CON LUZ LED",
+    "precio": 18500,
+    "categoria": "ILUMINACION",
+    "imagen": "https://drive.google.com/file/d/13L-uzzWQc2WA0Il1vZ-cKLHbL-CaGHOI/view?usp=drivesdk",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
+  },
+  {
+    "codigo": "904",
+    "nombre": "LAMPARA HUMIDIFICADOR LUNA 3D",
+    "precio": 18300,
+    "categoria": "ILUMINACION",
+    "imagen": "https://drive.google.com/file/d/1s01DPDdIvfiDhDwgRwuuybjhAkZlzE-n/view?usp=drivesdk",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
+  },
+  {
+    "codigo": "1730",
+    "nombre": "LÁMPARA DE CRISTAL TACTIL LEGATUS",
+    "precio": 14500,
+    "categoria": "ILUMINACION",
+    "imagen": "https://drive.google.com/file/d/144CEDE19wKrGjULUJuYa7dtp54_AKgA4/view?usp=drivesdk",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
+  },
+  {
+    "codigo": "1748",
+    "nombre": "LAMPARA VELADOR DE ESCRITORIO TACTIL LEGATUS",
+    "precio": 21000,
+    "categoria": "ILUMINACION",
+    "imagen": "https://drive.google.com/file/d/1_WR7AH87jkvwPLCwUTUWgxw2zAQ4I7zr/view?usp=drivesdk",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
+  },
+  {
+    "codigo": "312",
+    "nombre": "REFLECTOR LED PORTATIL PANEL RL-900",
+    "precio": 38000,
+    "categoria": "ILUMINACION",
+    "imagen": "https://drive.google.com/uc?id=1tOIL8KcoUQk8daQPfhMwHEl6uSwuzGH8",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
   },
   {
     "codigo": "314",
@@ -122,8 +275,39 @@
     "precio": 20000,
     "categoria": "ILUMINACION",
     "imagen": "https://drive.google.com/uc?id=1APY3xhjvbkvu30o4ZdQlgFf_hZVEL4XY",
-    "estado": "ULTIMOS DISPONIBLES",
-    "stock": 1
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
+  },
+  {
+    "codigo": "916",
+    "nombre": "TIRA NEÓN LED RBG CON CONTROL",
+    "precio": 33500,
+    "categoria": "ILUMINACION",
+    "imagen": "https://drive.google.com/file/d/14G92pAtnwZgUjyJPVfrF7D8DEyjcGoSa/view?usp=drivesdk",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
+  },
+  {
+    "codigo": "670",
+    "nombre": "TIRA DE LUZ LED LEGATUS LPLO4OA 24W",
+    "precio": 11500,
+    "categoria": "ILUMINACION",
+    "imagen": "https://drive.google.com/uc?id=10IMWyX1SYkGqq8VzLSnNbX7JC8_ABXPc",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
+  },
+  {
+    "codigo": "1709",
+    "nombre": "LINTERNA PORTÁTIL CON ENCENDEDOR RECARCABLE",
+    "precio": 5000,
+    "categoria": "ILUMINACION",
+    "imagen": "https://drive.google.com/file/d/1H3wx9cg9GIO_4ywtNaufR46X3RJT5x4o/view?usp=drivesdk",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
   },
   {
     "codigo": "812",
@@ -132,6 +316,7 @@
     "categoria": "JUGUETERIA",
     "imagen": "https://drive.google.com/file/d/18cSxFvjvV9e_M55Asior65UjvvpMnr7E/view?usp=drivesdk",
     "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
     "stock": 6
   },
   {
@@ -141,6 +326,7 @@
     "categoria": "JUGUETERIA",
     "imagen": "https://drive.google.com/uc?id=1AfRvknY8jNy36WCd83oStGTNjokaYiC2",
     "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
     "stock": 2
   },
   {
@@ -150,7 +336,8 @@
     "categoria": "JUGUETERIA",
     "imagen": "https://drive.google.com/uc?id=16OTTTFdwWgSyomRKAt3m1NMjnwVor-6a",
     "estado": "ULTIMOS DISPONIBLES",
-    "stock": 6
+    "estadoCodigo": 2,
+    "stock": 7
   },
   {
     "codigo": "66",
@@ -159,16 +346,58 @@
     "categoria": "JUGUETERIA",
     "imagen": "https://drive.google.com/uc?id=1ZF0zFDeulSrS-3xRiB6-YPybnd3xzhpC",
     "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
     "stock": 5
+  },
+  {
+    "codigo": "321",
+    "nombre": "CONSOLA PUSH RUSSIA/CONSOLA BAILE",
+    "precio": 3500,
+    "categoria": "JUGUETERIA",
+    "imagen": "https://drive.google.com/uc?id=11y4Q7uLd4XSviMKbjs4QoF7Ko5Ph9UXK",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
   },
   {
     "codigo": "63",
     "nombre": "MUNECA BARBIE",
-    "precio": 9500,
+    "precio": 9000,
     "categoria": "JUGUETERIA",
     "imagen": "https://drive.google.com/uc?id=1RhFfCQs-WuOHJ3hOPR_OoWmKthCZ7zAR",
     "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
     "stock": 1
+  },
+  {
+    "codigo": "332",
+    "nombre": "PULSERA LABUBU CON LUZ Y SONIDO",
+    "precio": 5500,
+    "categoria": "JUGUETERIA",
+    "imagen": "https://drive.google.com/uc?id=1DEWgKgKYQSEKaMSetnUkbokXuc9lf5d-",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
+  },
+  {
+    "codigo": "1011",
+    "nombre": "RELOJ DIGITAL INFANTIL",
+    "precio": 5800,
+    "categoria": "JUGUETERIA",
+    "imagen": "https://drive.google.com/file/d/1hdRMXav-Q18yaKj9RwP1hzhomd6uO4r0/view?usp=drivesdk",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
+  },
+  {
+    "codigo": "1002",
+    "nombre": "CONSOLA PORTATIL +500 JUEGOS",
+    "precio": 29000,
+    "categoria": "JUGUETERIA",
+    "imagen": "https://drive.google.com/file/d/1UXfW7CKmypH7mP8ksHzlE5kIMFTHcMpG/view?usp=drivesdk",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
   },
   {
     "codigo": "606",
@@ -177,6 +406,7 @@
     "categoria": "LIBRERIA",
     "imagen": "https://drive.google.com/uc?id=1flf9iDka0kHZqQ1IItHRCBYjoP3n8gQ4",
     "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
     "stock": 2
   },
   {
@@ -186,7 +416,58 @@
     "categoria": "CUIDADO PERSONAL",
     "imagen": "https://drive.google.com/uc?id=1kHzXSDXwWa1vq_esoqHL8d1FURHVGdwY",
     "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
     "stock": 6
+  },
+  {
+    "codigo": "11",
+    "nombre": "CORTA PELO VINTAGE T9",
+    "precio": 10000,
+    "categoria": "CUIDADO PERSONAL",
+    "imagen": "https://drive.google.com/uc?id=1OSYZO7ecFMz4cOENTARgVKJDikECMTs_",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
+  },
+  {
+    "codigo": "106",
+    "nombre": "CORTA PELO VINTAGE T9 PLASTIC DL-1503AB1",
+    "precio": 7000,
+    "categoria": "CUIDADO PERSONAL",
+    "imagen": "https://drive.google.com/uc?id=1lDnolNLtWgAVF7wbv8rDhzdxeN8sEnZL",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
+  },
+  {
+    "codigo": "1003",
+    "nombre": "CORTA PELO CON DISPLAY LEGATUS LPE004A",
+    "precio": 21500,
+    "categoria": "CUIDADO PERSONAL",
+    "imagen": "https://drive.google.com/file/d/1Wdi2v-VAWE7GEQh5xxu8aTj8CTlmttNV/view?usp=drivesdk",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
+  },
+  {
+    "codigo": "128",
+    "nombre": "TIRA DE FOCOS PARA ESPEJO VANITY MIRROR",
+    "precio": 18000,
+    "categoria": "CUIDADO PERSONAL",
+    "imagen": "https://drive.google.com/uc?id=1AATzHlvpRkri20dHnnNUktMpEpf7c8AB",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
+  },
+  {
+    "codigo": "828",
+    "nombre": "CORTAPELO ORYX CP1031",
+    "precio": 24000,
+    "categoria": "CUIDADO PERSONAL",
+    "imagen": "https://drive.google.com/file/d/1eq36ev4Oy_IXfOGk5YSBl-SE5XAVvh8n/view?usp=drivesdk",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
   },
   {
     "codigo": "15",
@@ -195,7 +476,18 @@
     "categoria": "CUIDADO PERSONAL",
     "imagen": "https://drive.google.com/uc?id=1ZShV8cAQWrcJow0Jog42bwr-clamzlmQ",
     "estado": "ULTIMOS DISPONIBLES",
-    "stock": 2
+    "estadoCodigo": 2,
+    "stock": 1
+  },
+  {
+    "codigo": "568",
+    "nombre": "PLANCHITA P/PELO PRO NANO TITANIUM S1134",
+    "precio": 25000,
+    "categoria": "CUIDADO PERSONAL",
+    "imagen": "https://drive.google.com/uc?id=1KQO2N8rsovi1aaZbYDN7qj3KvnllvpwO",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
   },
   {
     "codigo": "127",
@@ -204,7 +496,78 @@
     "categoria": "CUIDADO PERSONAL",
     "imagen": "https://drive.google.com/uc?id=1z3IVh-zuSx2iAqgMV45S1DNeHc6yNKFs",
     "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
     "stock": 1
+  },
+  {
+    "codigo": "108",
+    "nombre": "DEPILADORA 4 EN 1 DL-6043",
+    "precio": 36000,
+    "categoria": "CUIDADO PERSONAL",
+    "imagen": "https://drive.google.com/uc?id=1SCEE68SqiW3pTGeTOMIRfXPTXiRV0Mia",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
+  },
+  {
+    "codigo": "985",
+    "nombre": "DEPILADORA DE CRISTAL EPILATOR",
+    "precio": 3500,
+    "categoria": "CUIDADO PERSONAL",
+    "imagen": "https://drive.google.com/file/d/1lQbYbb4wLTU_6E5zizoviF3y5TxeqfRX/view?usp=drivesdk",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
+  },
+  {
+    "codigo": "1763",
+    "nombre": "DEPILADORA 3 EN 1 RECARGABLE ORYX",
+    "precio": 48000,
+    "categoria": "CUIDADO PERSONAL",
+    "imagen": "https://drive.google.com/file/d/1l0ha0GcYdBHaic9z3Dm6FEOA41yhSJst/view?usp=drivesdk",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
+  },
+  {
+    "codigo": "1697",
+    "nombre": "SET DE BELLEZA X6 PCS BELIEVE",
+    "precio": 14500,
+    "categoria": "CUIDADO PERSONAL",
+    "imagen": "https://drive.google.com/file/d/1zHOhti19RoAXWFjGjtm6IhYgWSoZ7poO/view?usp=drivesdk",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
+  },
+  {
+    "codigo": "1767",
+    "nombre": "SET DE BELLEZA X7 PCS PRETTY",
+    "precio": 16000,
+    "categoria": "CUIDADO PERSONAL",
+    "imagen": "https://drive.google.com/file/d/1lA08y7lASBDaouSQCmZtH6mnB74WpWq-/view?usp=drivesdk",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
+  },
+  {
+    "codigo": "1733",
+    "nombre": "SET DE PEDICURA X9PCS NICE TOOLS",
+    "precio": 18000,
+    "categoria": "CUIDADO PERSONAL",
+    "imagen": "https://drive.google.com/file/d/1VIplCj7BAiU33wqdxrLapwawomexe-z4/view?usp=drivesdk",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
+  },
+  {
+    "codigo": "1699",
+    "nombre": "SET DE ESPONJAS DE MAQUILLAJE X8",
+    "precio": 12000,
+    "categoria": "CUIDADO PERSONAL",
+    "imagen": "https://drive.google.com/file/d/1k8kWZnO7F9NfC4Utc1Cw2HON7nDkGPsk/view?usp=drivesdk",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
   },
   {
     "codigo": "37",
@@ -213,7 +576,38 @@
     "categoria": "TECNOLOGIA",
     "imagen": "https://drive.google.com/uc?id=1c006E6BiIX2QBqnUL0RmIeiHqrMXcfhI",
     "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
     "stock": 2
+  },
+  {
+    "codigo": "229",
+    "nombre": "ESTABILIZADOR KANJI SL9205",
+    "precio": 62000,
+    "categoria": "TECNOLOGIA",
+    "imagen": "https://drive.google.com/uc?id=1RLBEshPCxRSmX-eHO6U6SJhBLOEPwRiw",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
+  },
+  {
+    "codigo": "199",
+    "nombre": "LINGA ANCHI 1.2M",
+    "precio": 7000,
+    "categoria": "SEGURIDAD",
+    "imagen": "https://drive.google.com/uc?id=1w2jYeCB2XvXADBWWfBeVyJEr0oyn51gM",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
+  },
+  {
+    "codigo": "1355",
+    "nombre": "CADENA CON CANDADO DE SEGURIDAD - OG I 2MB",
+    "precio": 15000,
+    "categoria": "SEGURIDAD",
+    "imagen": "https://drive.google.com/file/d/1FY3QoUsuM_4aMT22G7LKa0k3kl7loeTM/view?usp=drivesdk",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
   },
   {
     "codigo": "36",
@@ -222,33 +616,97 @@
     "categoria": "COCINA",
     "imagen": "https://drive.google.com/uc?id=1lNc80yJIIXzjLc_HnGTiQgRyDwdSj5rk",
     "estado": "ULTIMOS DISPONIBLES",
-    "stock": 6
+    "estadoCodigo": 2,
+    "stock": 5
   },
   {
-    "codigo": "580",
-    "nombre": "CONTROL DE AIRE",
-    "precio": 6200,
+    "codigo": "679",
+    "nombre": "RAQUETA MATA MOSQUITO BLANCA",
+    "precio": 15000,
     "categoria": "HOGAR",
-    "imagen": "https://drive.google.com/uc?id=1O60uoCU-2hxi3oYWZ1PtSVhH0dEzRRZq",
-    "estado": "ULTIMOS DISPONIBLES",
-    "stock": 1
+    "imagen": "https://drive.google.com/uc?id=1V06Sh2OiDgYTvnH4vXJIfZ8YkCDfgwPU",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
   },
   {
-    "codigo": "45",
-    "nombre": "PILAS ORYX AA X4",
-    "precio": 2000,
+    "codigo": "891",
+    "nombre": "ANAFE ELECTRICO ORYX 1HORNALLA HPS-102",
+    "precio": 32000,
     "categoria": "HOGAR",
-    "imagen": "https://drive.google.com/uc?id=1cKySAao_6rEnc_E6ymw3HjFpjteuH3tp",
-    "estado": "ULTIMOS DISPONIBLES",
-    "stock": 4
+    "imagen": "https://drive.google.com/file/d/1ZUIFNk8gDq8dEUivGdbvuW_yqtjjtvG9/view?usp=drivesdk",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
   },
   {
-    "codigo": "538",
-    "nombre": "CINTA AISLADORA ROLLO X10",
-    "precio": 9000,
+    "codigo": "275",
+    "nombre": "TOSTADORA 2 RANURAS ORYX OR-501",
+    "precio": 36000,
+    "categoria": "COCINA",
+    "imagen": "https://drive.google.com/uc?id=1AKQbcxdC4cXyN1NmFu6g-XzDbgcltH4a",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
+  },
+  {
+    "codigo": "48",
+    "nombre": "TIMBRE CON PILAS 9610DC",
+    "precio": 13000,
+    "categoria": "HOGAR",
+    "imagen": "https://drive.google.com/uc?id=1FXgqtxq8txGgZC0Gy9k-R6hFH0x8Ar3N",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
+  },
+  {
+    "codigo": "268",
+    "nombre": "SET X3 DE BOTELLAS DE AGUA BT01/21-26",
+    "precio": 16000,
+    "categoria": "BOTELLAS Y TERMOS",
+    "imagen": "https://drive.google.com/uc?id=1QP24NmL6Hixl81C_SP1SNukBmr3sVlV2",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
+  },
+  {
+    "codigo": "432",
+    "nombre": "BOTELLA DEPORTIVA TÉRMICA 750ML SPORT",
+    "precio": 18000,
+    "categoria": "BOTELLAS Y TERMOS",
+    "imagen": "https://drive.google.com/uc?id=1PZwW7y6EwXJh8UEM9FnsGqPQupnnw4fe",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
+  },
+  {
+    "codigo": "1710",
+    "nombre": "TERMO BALA ACERO INOXIDABLE ORYX 1L",
+    "precio": 23000,
+    "categoria": "BOTELLAS Y TERMOS",
+    "imagen": "https://drive.google.com/file/d/1pQFOADQYBYBluqTQc9gNmzZ7oXEy3VPy/view?usp=drivesdk",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
+  },
+  {
+    "codigo": "1055",
+    "nombre": "TERMO 1.4 LITROS DE ACERO ORYX",
+    "precio": 30000,
+    "categoria": "BOTELLAS Y TERMOS",
+    "imagen": "https://drive.google.com/file/d/1gTT3igwTynaWCyDL-HGCbksXcJJQJDTo/view?usp=drivesdk",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
+  },
+  {
+    "codigo": "1747",
+    "nombre": "ZAPATILLA RACK PROLONGADOR ROYALCELL",
+    "precio": 35000,
     "categoria": "HERRAMIENTAS",
-    "imagen": "https://drive.google.com/uc?id=1hdXrWTOP6JhDdOuGHN_n7zozjblhTCWW",
-    "estado": "ULTIMOS DISPONIBLES",
-    "stock": 1
+    "imagen": "https://drive.google.com/file/d/1ovi6L4JJ-bR1tfNI2G-G1Zty5R1ZHrFL/view?usp=drivesdk",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
   }
 ]
