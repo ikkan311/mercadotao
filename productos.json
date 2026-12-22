@@ -1,13 +1,323 @@
 [
   {
-    "codigo": "1754",
-    "nombre": "CARGADOR CARGA RAPIDA 3.4 TIPO C ROYAL CELL",
-    "precio": 4500,
-    "categoria": "CARGADORES",
-    "imagen": "https://drive.google.com/file/d/1Uv1Fg3aDex71P7vDwtZt_nzwl4vW0uwU/view?usp=drivesdk",
+    "codigo": "840",
+    "nombre": "LINTERNA MS-807",
+    "precio": 9000,
+    "categoria": "ILUMINACION",
+    "imagen": "https://drive.google.com/file/d/11Rx_s_wXoPVRCSFZmyp5o33HUPm5vveQ/view?usp=drivesdk",
     "estado": "A PEDIDO (de 7 a 10 días)",
     "estadoCodigo": 3,
     "stock": 0
+  },
+  {
+    "codigo": "1773",
+    "nombre": "AURICULARES SUPER BASS CON PANTALLA",
+    "precio": 15500,
+    "categoria": "AURICULARES",
+    "imagen": "https://drive.google.com/file/d/1cBpa167KpKq8QRrffY4Ql91DFy9Uficp/view?usp=drivesdk",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
+  },
+  {
+    "codigo": "1043",
+    "nombre": "SELLADORA DE BOLSAS AL VACIO RECARGABLE",
+    "precio": 18000,
+    "categoria": "HERRAMIENTAS",
+    "imagen": "https://drive.google.com/file/d/1C8mGhhcjk5yIbsR67pUTjcX9mGNArRMO/view?usp=drivesdk",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
+  },
+  {
+    "codigo": "810",
+    "nombre": "AURICULARES INALÁMBRICOS RW-Y90 ROYALCELL",
+    "precio": 23500,
+    "categoria": "AURICULARES",
+    "imagen": "https://drive.google.com/file/d/18UnL2HTwy7yCjzIZ_bsgUfBapdey3eT_/view?usp=drivesdk",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
+  },
+  {
+    "codigo": "809",
+    "nombre": "AURICULARES INALÁMBRICOS AIR CLIP ROYALCELL",
+    "precio": 24000,
+    "categoria": "AURICULARES",
+    "imagen": "https://drive.google.com/file/d/1fvcjQj4sj4saJFeMgXClTkqrgUoz1L6s/view?usp=drivesdk",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
+  },
+  {
+    "codigo": "1044",
+    "nombre": "SET DE 12 CUBIERTOS ASADEROS DE MADERA",
+    "precio": 42500,
+    "categoria": "COCINA",
+    "imagen": "https://drive.google.com/file/d/1fjT10y33llHLfN9NmC_msRiXB81juzSj/view?usp=drivesdk",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
+  },
+  {
+    "codigo": "49",
+    "nombre": "PILAS REDONDAS CR2032 X 5",
+    "precio": 1800,
+    "categoria": "HOGAR",
+    "imagen": "https://drive.google.com/uc?id=1zCGOIOB0lfoXimp8PnEybOl8eR642qw7",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
+  },
+  {
+    "codigo": "1007",
+    "nombre": "MASCARA DE NEOPRENE Y POLAR",
+    "precio": 2000,
+    "categoria": "CUIDADO PERSONAL",
+    "imagen": "https://drive.google.com/file/d/1RGwyZCQyoSWLMXxKIDFd6KnaBU7sXhfv/view?usp=drivesdk",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
+  },
+  {
+    "codigo": "1788",
+    "nombre": "SET DE MANICURA X8PCS EN ESTUCHE",
+    "precio": 5000,
+    "categoria": "CUIDADO PERSONAL",
+    "imagen": "https://drive.google.com/file/d/1ng09W-Wjij4XV_d1nOmJ56REd8tOJVuH/view?usp=drivesdk",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
+  },
+  {
+    "codigo": "1701",
+    "nombre": "ENCENDEDOR ELECTRICO RECARGABLE",
+    "precio": 7000,
+    "categoria": "HOGAR",
+    "imagen": "https://drive.google.com/file/d/1Jw9XCw8gqPNJjpGeCCJS1ycEUNTYNqNk/view?usp=drivesdk",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
+  },
+  {
+    "codigo": "991",
+    "nombre": "KIT DE ARTE X42 PIEZAS ERAZER",
+    "precio": 7500,
+    "categoria": "LIBRERIA",
+    "imagen": "https://drive.google.com/file/d/1g-KbjIH-LeFsMrB6GeD5JciI4LWEIh5Y/view?usp=drivesdk",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
+  },
+  {
+    "codigo": "617",
+    "nombre": "KIT DE ARTE 68 PIEZAS ERAZER",
+    "precio": 11300,
+    "categoria": "LIBRERIA",
+    "imagen": "https://drive.google.com/uc?id=1KP_hScjWMoe0uWSNO8NcH_L5dUMcg6hh",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
+  },
+  {
+    "codigo": "465",
+    "nombre": "VASO TÉRMICO ACERO INOXIDABLE SUONO 1200ML",
+    "precio": 28000,
+    "categoria": "BOTELLAS Y TERMOS",
+    "imagen": "https://drive.google.com/uc?id=1Pt5iiOmiO9cO7ObdQRO1VXxx2XfxQAkX",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
+  },
+  {
+    "codigo": "646",
+    "nombre": "KIT DE GEOMETRIA X7 PIEZAS",
+    "precio": 2800,
+    "categoria": "LIBRERIA",
+    "imagen": "https://drive.google.com/uc?id=1bNB7BF7ryBjiT7WOqVD52e6E9I2316rf",
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
+  },
+  {
+    "codigo": "898",
+    "nombre": "CABLE USB LG-5006 TIPO C",
+    "precio": 2600,
+    "categoria": "CABLES",
+    "imagen": "https://drive.google.com/file/d/1H0nrkOYPkustyHlP7n_VnSWpPDZi6QE7/view?usp=drivesdk",
+    "estado": "CON STOCK",
+    "estadoCodigo": 1,
+    "stock": 10
+  },
+  {
+    "codigo": "138",
+    "nombre": "CARGADOR DE NOTEBOOK UNIVERSAL",
+    "precio": 16500,
+    "categoria": "CARGADORES",
+    "imagen": "https://drive.google.com/uc?id=10_eav-lPG4bXjQDbcboheQ6Ip5OTQTU8",
+    "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
+    "stock": 1
+  },
+  {
+    "codigo": "286",
+    "nombre": "FOCO GIRATORIO LED OSR",
+    "precio": 3900,
+    "categoria": "ILUMINACION",
+    "imagen": "https://drive.google.com/uc?id=18dorJSqgwt2_STlTMpVxo8ROHQPSpVOr",
+    "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
+    "stock": 1
+  },
+  {
+    "codigo": "15",
+    "nombre": "CEPILLO ORYX MODELADOR 3 EN 1",
+    "precio": 25000,
+    "categoria": "CUIDADO PERSONAL",
+    "imagen": "https://drive.google.com/uc?id=1ZShV8cAQWrcJow0Jog42bwr-clamzlmQ",
+    "estado": "CON STOCK",
+    "estadoCodigo": 1,
+    "stock": 1
+  },
+  {
+    "codigo": "127",
+    "nombre": "SECADOR DE PELO SEIS SP 34 2400W",
+    "precio": 29000,
+    "categoria": "CUIDADO PERSONAL",
+    "imagen": "https://drive.google.com/uc?id=1z3IVh-zuSx2iAqgMV45S1DNeHc6yNKFs",
+    "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
+    "stock": 1
+  },
+  {
+    "codigo": "23",
+    "nombre": "CARGADOR P/ AUTO RC 4801 MICRO",
+    "precio": 5000,
+    "categoria": "CARGADORES",
+    "imagen": "https://drive.google.com/uc?id=1cW71loadL66DQJ33SQhQ3edkUutXtu9x",
+    "estado": "CON STOCK",
+    "estadoCodigo": 1,
+    "stock": 2
+  },
+  {
+    "codigo": "1014",
+    "nombre": "PARLANTE BT FANTASTIC QUALITY 3″ GTS-1362",
+    "precio": 15000,
+    "categoria": "PARLANTES",
+    "imagen": "https://drive.google.com/file/d/13jXAOyKWrItL8Kr5wx1ytTFBjrB4qRJM/view?usp=drivesdk",
+    "estado": "CON STOCK",
+    "estadoCodigo": 1,
+    "stock": 2
+  },
+  {
+    "codigo": "37",
+    "nombre": "JOYSTICK PS4 GENERICO LISO",
+    "precio": 36000,
+    "categoria": "TECNOLOGIA",
+    "imagen": "https://drive.google.com/uc?id=1c006E6BiIX2QBqnUL0RmIeiHqrMXcfhI",
+    "estado": "CON STOCK",
+    "estadoCodigo": 1,
+    "stock": 2
+  },
+  {
+    "codigo": "17",
+    "nombre": "CABLE APPLE IPHONE TIPO C A C",
+    "precio": 3600,
+    "categoria": "CABLES",
+    "imagen": "https://drive.google.com/uc?id=1_5I021ePLX2kftD5dsVAXLKMXI1hIpeA",
+    "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
+    "stock": 2
+  },
+  {
+    "codigo": "452",
+    "nombre": "CARGADOR LEGATUS 3.4 MICRO",
+    "precio": 4700,
+    "categoria": "CARGADORES",
+    "imagen": "https://drive.google.com/uc?id=1oBvIBj9hq9PCwEA4OqB9fyqnclZvqEB5",
+    "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
+    "stock": 3
+  },
+  {
+    "codigo": "1764",
+    "nombre": "CARGADOR CARGA RAPIDA 3.4 MICRO ROYAL CELL",
+    "precio": 0,
+    "categoria": "General",
+    "imagen": "https://drive.google.com/file/d/1RjIT12kxEpfUUk9P7xFrnX1x26rJ5ml_/view?usp=drivesdk",
+    "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
+    "stock": 3
+  },
+  {
+    "codigo": "66",
+    "nombre": "SALVAVIDAS 50CM ESTAMPADO",
+    "precio": 3500,
+    "categoria": "JUGUETERIA",
+    "imagen": "https://drive.google.com/uc?id=1ZF0zFDeulSrS-3xRiB6-YPybnd3xzhpC",
+    "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
+    "stock": 3
+  },
+  {
+    "codigo": "36",
+    "nombre": "DELANTAL DE COCINA TELA TRUCKER",
+    "precio": 11000,
+    "categoria": "COCINA",
+    "imagen": "https://drive.google.com/uc?id=1lNc80yJIIXzjLc_HnGTiQgRyDwdSj5rk",
+    "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
+    "stock": 5
+  },
+  {
+    "codigo": "3",
+    "nombre": "GUANTES WINDS STOPPER XY AV24063",
+    "precio": 9000,
+    "categoria": "CUIDADO PERSONAL",
+    "imagen": "https://drive.google.com/uc?id=1kHzXSDXwWa1vq_esoqHL8d1FURHVGdwY",
+    "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
+    "stock": 6
+  },
+  {
+    "codigo": "812",
+    "nombre": "BANDERA DE ARGENTINA 90X60 cm",
+    "precio": 0,
+    "categoria": "JUGUETERIA",
+    "imagen": "https://drive.google.com/file/d/18cSxFvjvV9e_M55Asior65UjvvpMnr7E/view?usp=drivesdk",
+    "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
+    "stock": 6
+  },
+  {
+    "codigo": "67",
+    "nombre": "PELOTA INFLABLE 50CM CHOCOLATE",
+    "precio": 3800,
+    "categoria": "JUGUETERIA",
+    "imagen": "https://drive.google.com/uc?id=16OTTTFdwWgSyomRKAt3m1NMjnwVor-6a",
+    "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
+    "stock": 2
+  },
+  {
+    "codigo": "27",
+    "nombre": "CABLE USB LG-5008 MICRO",
+    "precio": 2400,
+    "categoria": "CABLES",
+    "imagen": "https://drive.google.com/uc?id=1TfyIwJKlUGCrgKLQogOX8agKlEWa2lIv",
+    "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
+    "stock": 9
+  },
+  {
+    "codigo": "1",
+    "nombre": "BOLSA DE AGUA PARA CELULAR",
+    "precio": 2500,
+    "categoria": "ACCESORIOS",
+    "imagen": "https://drive.google.com/uc?id=1ph9xd6lG3jxoHx313OGMhR6WKMLodk1T",
+    "estado": "ULTIMOS DISPONIBLES",
+    "estadoCodigo": 2,
+    "stock": 21
   },
   {
     "codigo": "33",
@@ -15,16 +325,6 @@
     "precio": 6900,
     "categoria": "CARGADORES",
     "imagen": "https://drive.google.com/uc?id=19z1XirI6u3nBsdZRnUpbqvoUwgjDqxFi",
-    "estado": "A PEDIDO (de 7 a 10 días)",
-    "estadoCodigo": 3,
-    "stock": 0
-  },
-  {
-    "codigo": "1721",
-    "nombre": "CARGADOR ROYALCELL 20W C A C",
-    "precio": 8500,
-    "categoria": "CARGADORES",
-    "imagen": "https://drive.google.com/file/d/1DkmCP9Sw5OAl9W-UuRdh-I2PV0eTmXA5/view?usp=drivesdk",
     "estado": "A PEDIDO (de 7 a 10 días)",
     "estadoCodigo": 3,
     "stock": 0
@@ -50,16 +350,6 @@
     "stock": 0
   },
   {
-    "codigo": "23",
-    "nombre": "CARGADOR P/ AUTO RC 4801 MICRO",
-    "precio": 5000,
-    "categoria": "CARGADORES",
-    "imagen": "https://drive.google.com/uc?id=1cW71loadL66DQJ33SQhQ3edkUutXtu9x",
-    "estado": "CON STOCK",
-    "estadoCodigo": 1,
-    "stock": 2
-  },
-  {
     "codigo": "1737",
     "nombre": "CARGADOR RAPIDO PARA AUTO 66W 4 EN 1",
     "precio": 28000,
@@ -78,16 +368,6 @@
     "estado": "A PEDIDO (de 7 a 10 días)",
     "estadoCodigo": 3,
     "stock": 0
-  },
-  {
-    "codigo": "138",
-    "nombre": "CARGADOR DE NOTEBOOK UNIVERSAL",
-    "precio": 16500,
-    "categoria": "CARGADORES",
-    "imagen": "https://drive.google.com/uc?id=10_eav-lPG4bXjQDbcboheQ6Ip5OTQTU8",
-    "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
-    "stock": 1
   },
   {
     "codigo": "678",
@@ -110,14 +390,14 @@
     "stock": 0
   },
   {
-    "codigo": "27",
-    "nombre": "CABLE USB LG-5008 MICRO",
-    "precio": 2400,
+    "codigo": "20",
+    "nombre": "CABLE USB LG-5009 TIPO C",
+    "precio": 2000,
     "categoria": "CABLES",
     "imagen": "https://drive.google.com/uc?id=1TfyIwJKlUGCrgKLQogOX8agKlEWa2lIv",
-    "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
-    "stock": 15
+    "estado": "A PEDIDO (de 7 a 10 días)",
+    "estadoCodigo": 3,
+    "stock": 0
   },
   {
     "codigo": "425",
@@ -128,16 +408,6 @@
     "estado": "A PEDIDO (de 7 a 10 días)",
     "estadoCodigo": 3,
     "stock": 0
-  },
-  {
-    "codigo": "1",
-    "nombre": "BOLSA DE AGUA PARA CELULAR",
-    "precio": 2500,
-    "categoria": "ACCESORIOS",
-    "imagen": "https://drive.google.com/uc?id=1ph9xd6lG3jxoHx313OGMhR6WKMLodk1T",
-    "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
-    "stock": 21
   },
   {
     "codigo": "430",
@@ -230,41 +500,11 @@
     "stock": 0
   },
   {
-    "codigo": "1773",
-    "nombre": "AURICULARES SUPER BASS CON PANTALLA",
-    "precio": 15500,
-    "categoria": "AURICULARES",
-    "imagen": "https://drive.google.com/file/d/1cBpa167KpKq8QRrffY4Ql91DFy9Uficp/view?usp=drivesdk",
-    "estado": "A PEDIDO (de 7 a 10 días)",
-    "estadoCodigo": 3,
-    "stock": 0
-  },
-  {
-    "codigo": "810",
-    "nombre": "AURICULARES INALÁMBRICOS RW-Y90 ROYALCELL",
-    "precio": 23500,
-    "categoria": "AURICULARES",
-    "imagen": "https://drive.google.com/file/d/18UnL2HTwy7yCjzIZ_bsgUfBapdey3eT_/view?usp=drivesdk",
-    "estado": "A PEDIDO (de 7 a 10 días)",
-    "estadoCodigo": 3,
-    "stock": 0
-  },
-  {
     "codigo": "964",
     "nombre": "AURICULARES BT 5.4 ROYALCELL RW-Y531",
     "precio": 23500,
     "categoria": "AURICULARES",
     "imagen": "https://drive.google.com/file/d/1TBTsZx5E8GrVSle147gyI-YyuAtxuPbF/view?usp=drivesdk",
-    "estado": "A PEDIDO (de 7 a 10 días)",
-    "estadoCodigo": 3,
-    "stock": 0
-  },
-  {
-    "codigo": "809",
-    "nombre": "AURICULARES INALÁMBRICOS AIR CLIP ROYALCELL",
-    "precio": 24000,
-    "categoria": "AURICULARES",
-    "imagen": "https://drive.google.com/file/d/1fvcjQj4sj4saJFeMgXClTkqrgUoz1L6s/view?usp=drivesdk",
     "estado": "A PEDIDO (de 7 a 10 días)",
     "estadoCodigo": 3,
     "stock": 0
@@ -288,16 +528,6 @@
     "estado": "A PEDIDO (de 7 a 10 días)",
     "estadoCodigo": 3,
     "stock": 0
-  },
-  {
-    "codigo": "1014",
-    "nombre": "PARLANTE BT FANTASTIC QUALITY 3″ GTS-1362",
-    "precio": 15000,
-    "categoria": "PARLANTES",
-    "imagen": "https://drive.google.com/file/d/13jXAOyKWrItL8Kr5wx1ytTFBjrB4qRJM/view?usp=drivesdk",
-    "estado": "CON STOCK",
-    "estadoCodigo": 1,
-    "stock": 2
   },
   {
     "codigo": "1015",
@@ -330,26 +560,6 @@
     "stock": 0
   },
   {
-    "codigo": "906",
-    "nombre": "LINTERNA 18 LED RECARGABLE MS815",
-    "precio": 11000,
-    "categoria": "ILUMINACION",
-    "imagen": "https://drive.google.com/file/d/1sRWOCOXkk_TfzIRbFZ0561ajwM7F3Izr/view?usp=drivesdk",
-    "estado": "A PEDIDO (de 7 a 10 días)",
-    "estadoCodigo": 3,
-    "stock": 0
-  },
-  {
-    "codigo": "1701",
-    "nombre": "ENCENDEDOR ELECTRICO RECARGABLE",
-    "precio": 7000,
-    "categoria": "HOGAR",
-    "imagen": "https://drive.google.com/file/d/1Jw9XCw8gqPNJjpGeCCJS1ycEUNTYNqNk/view?usp=drivesdk",
-    "estado": "A PEDIDO (de 7 a 10 días)",
-    "estadoCodigo": 3,
-    "stock": 0
-  },
-  {
     "codigo": "1694",
     "nombre": "MINI LINTERNA TACTICA 911 RECARGABLE",
     "precio": 5500,
@@ -368,16 +578,6 @@
     "estado": "A PEDIDO (de 7 a 10 días)",
     "estadoCodigo": 3,
     "stock": 0
-  },
-  {
-    "codigo": "286",
-    "nombre": "FOCO GIRATORIO LED OSR",
-    "precio": 3900,
-    "categoria": "ILUMINACION",
-    "imagen": "https://drive.google.com/uc?id=18dorJSqgwt2_STlTMpVxo8ROHQPSpVOr",
-    "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
-    "stock": 1
   },
   {
     "codigo": "995",
@@ -408,16 +608,6 @@
     "estado": "A PEDIDO (de 7 a 10 días)",
     "estadoCodigo": 3,
     "stock": 0
-  },
-  {
-    "codigo": "55",
-    "nombre": "HUMIDIFICADOR 036/041",
-    "precio": 12800,
-    "categoria": "ILUMINACION",
-    "imagen": "https://drive.google.com/uc?id=1EWo66EHn9vFoT6yowfHx4EgqHqzqZC-5",
-    "estado": "CON STOCK",
-    "estadoCodigo": 1,
-    "stock": 2
   },
   {
     "codigo": "233",
@@ -550,36 +740,6 @@
     "stock": 0
   },
   {
-    "codigo": "330",
-    "nombre": "PELOTA DE FUTBOL NUMERO 5 SPIDERMAN",
-    "precio": 9500,
-    "categoria": "JUGUETERIA",
-    "imagen": "https://drive.google.com/uc?id=1AfRvknY8jNy36WCd83oStGTNjokaYiC2",
-    "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
-    "stock": 2
-  },
-  {
-    "codigo": "67",
-    "nombre": "PELOTA INFLABLE 50CM CHOCOLATE",
-    "precio": 3800,
-    "categoria": "JUGUETERIA",
-    "imagen": "https://drive.google.com/uc?id=16OTTTFdwWgSyomRKAt3m1NMjnwVor-6a",
-    "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
-    "stock": 7
-  },
-  {
-    "codigo": "66",
-    "nombre": "SALVAVIDAS 50CM ESTAMPADO",
-    "precio": 3500,
-    "categoria": "JUGUETERIA",
-    "imagen": "https://drive.google.com/uc?id=1ZF0zFDeulSrS-3xRiB6-YPybnd3xzhpC",
-    "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
-    "stock": 5
-  },
-  {
     "codigo": "629",
     "nombre": "PIZARRA MAGICA INFANTIL 9PULG",
     "precio": 7600,
@@ -600,16 +760,6 @@
     "stock": 0
   },
   {
-    "codigo": "63",
-    "nombre": "MUNECA BARBIE",
-    "precio": 9000,
-    "categoria": "JUGUETERIA",
-    "imagen": "https://drive.google.com/uc?id=1RhFfCQs-WuOHJ3hOPR_OoWmKthCZ7zAR",
-    "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
-    "stock": 1
-  },
-  {
     "codigo": "335",
     "nombre": "RELOJ PROYECTOR LABUBU/CAPIBARA",
     "precio": 6500,
@@ -625,16 +775,6 @@
     "precio": 5500,
     "categoria": "JUGUETERIA",
     "imagen": "https://drive.google.com/uc?id=1DEWgKgKYQSEKaMSetnUkbokXuc9lf5d-",
-    "estado": "A PEDIDO (de 7 a 10 días)",
-    "estadoCodigo": 3,
-    "stock": 0
-  },
-  {
-    "codigo": "333",
-    "nombre": "PULSERA LABUBU CON LUZ, MOVIMIENTO Y SONIDO",
-    "precio": 5500,
-    "categoria": "JUGUETERIA",
-    "imagen": "https://drive.google.com/uc?id=1B5PpspAU4hHgye71Y9eh3ZraHbe1NeNW",
     "estado": "A PEDIDO (de 7 a 10 días)",
     "estadoCodigo": 3,
     "stock": 0
@@ -710,61 +850,11 @@
     "stock": 0
   },
   {
-    "codigo": "1775",
-    "nombre": "PIZARRA MAGICA LUMINOSA DE COLORES",
-    "precio": 8200,
-    "categoria": "JUGUETERIA",
-    "imagen": "https://drive.google.com/file/d/164ncaOQ0c83N77LyOolX1w_1haa2Qrpx/view?usp=drivesdk",
-    "estado": "A PEDIDO (de 7 a 10 días)",
-    "estadoCodigo": 3,
-    "stock": 0
-  },
-  {
     "codigo": "76",
     "nombre": "CALCULADORA LEGATUS LCC-11",
     "precio": 6500,
     "categoria": "LIBRERIA",
     "imagen": "https://drive.google.com/uc?id=1jHdC2owsCxcKyYDeuwZyw4iVqYYQOgIK",
-    "estado": "A PEDIDO (de 7 a 10 días)",
-    "estadoCodigo": 3,
-    "stock": 0
-  },
-  {
-    "codigo": "617",
-    "nombre": "KIT DE ARTE 68 PIEZAS ERAZER",
-    "precio": 11300,
-    "categoria": "LIBRERIA",
-    "imagen": "https://drive.google.com/uc?id=1KP_hScjWMoe0uWSNO8NcH_L5dUMcg6hh",
-    "estado": "A PEDIDO (de 7 a 10 días)",
-    "estadoCodigo": 3,
-    "stock": 0
-  },
-  {
-    "codigo": "646",
-    "nombre": "KIT DE GEOMETRIA X7 PIEZAS",
-    "precio": 2800,
-    "categoria": "LIBRERIA",
-    "imagen": "https://drive.google.com/uc?id=1bNB7BF7ryBjiT7WOqVD52e6E9I2316rf",
-    "estado": "A PEDIDO (de 7 a 10 días)",
-    "estadoCodigo": 3,
-    "stock": 0
-  },
-  {
-    "codigo": "606",
-    "nombre": "SET DE MARCADORES X36 DOBLE PUNTA TOUCH",
-    "precio": 13000,
-    "categoria": "LIBRERIA",
-    "imagen": "https://drive.google.com/uc?id=1flf9iDka0kHZqQ1IItHRCBYjoP3n8gQ4",
-    "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
-    "stock": 2
-  },
-  {
-    "codigo": "991",
-    "nombre": "KIT DE ARTE X42 PIEZAS ERAZER",
-    "precio": 7500,
-    "categoria": "LIBRERIA",
-    "imagen": "https://drive.google.com/file/d/1g-KbjIH-LeFsMrB6GeD5JciI4LWEIh5Y/view?usp=drivesdk",
     "estado": "A PEDIDO (de 7 a 10 días)",
     "estadoCodigo": 3,
     "stock": 0
@@ -800,16 +890,6 @@
     "stock": 0
   },
   {
-    "codigo": "1007",
-    "nombre": "MASCARA DE NEOPRENE Y POLAR",
-    "precio": 1980,
-    "categoria": "CUIDADO PERSONAL",
-    "imagen": "https://drive.google.com/file/d/1RGwyZCQyoSWLMXxKIDFd6KnaBU7sXhfv/view?usp=drivesdk",
-    "estado": "A PEDIDO (de 7 a 10 días)",
-    "estadoCodigo": 3,
-    "stock": 0
-  },
-  {
     "codigo": "1008",
     "nombre": "MÁSCARA PASAMONTAÑAS TÉRMICA",
     "precio": 5500,
@@ -818,16 +898,6 @@
     "estado": "A PEDIDO (de 7 a 10 días)",
     "estadoCodigo": 3,
     "stock": 0
-  },
-  {
-    "codigo": "3",
-    "nombre": "GUANTES WINDS STOPPER XY AV24063",
-    "precio": 9000,
-    "categoria": "CUIDADO PERSONAL",
-    "imagen": "https://drive.google.com/uc?id=1kHzXSDXwWa1vq_esoqHL8d1FURHVGdwY",
-    "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
-    "stock": 6
   },
   {
     "codigo": "990",
@@ -890,16 +960,6 @@
     "stock": 0
   },
   {
-    "codigo": "15",
-    "nombre": "CEPILLO ORYX MODELADOR 3 EN 1",
-    "precio": 25000,
-    "categoria": "CUIDADO PERSONAL",
-    "imagen": "https://drive.google.com/uc?id=1ZShV8cAQWrcJow0Jog42bwr-clamzlmQ",
-    "estado": "CON STOCK",
-    "estadoCodigo": 1,
-    "stock": 1
-  },
-  {
     "codigo": "981",
     "nombre": "CEPILLO MODELADOR 3 EN 1 ROTATIVO 360° ORYX",
     "precio": 42000,
@@ -918,16 +978,6 @@
     "estado": "A PEDIDO (de 7 a 10 días)",
     "estadoCodigo": 3,
     "stock": 0
-  },
-  {
-    "codigo": "127",
-    "nombre": "SECADOR DE PELO SEIS SP 34 2400W",
-    "precio": 29000,
-    "categoria": "CUIDADO PERSONAL",
-    "imagen": "https://drive.google.com/uc?id=1z3IVh-zuSx2iAqgMV45S1DNeHc6yNKFs",
-    "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
-    "stock": 1
   },
   {
     "codigo": "108",
@@ -1020,16 +1070,6 @@
     "stock": 0
   },
   {
-    "codigo": "1788",
-    "nombre": "SET DE MANICURA X8PCS EN ESTUCHE",
-    "precio": 5000,
-    "categoria": "CUIDADO PERSONAL",
-    "imagen": "https://drive.google.com/file/d/1ng09W-Wjij4XV_d1nOmJ56REd8tOJVuH/view?usp=drivesdk",
-    "estado": "A PEDIDO (de 7 a 10 días)",
-    "estadoCodigo": 3,
-    "stock": 0
-  },
-  {
     "codigo": "1735",
     "nombre": "KIT PARA BEBES X10 PCS BABY CARE",
     "precio": 23500,
@@ -1098,16 +1138,6 @@
     "estado": "A PEDIDO (de 7 a 10 días)",
     "estadoCodigo": 3,
     "stock": 0
-  },
-  {
-    "codigo": "37",
-    "nombre": "JOYSTICK PS4 GENERICO LISO",
-    "precio": 36000,
-    "categoria": "TECNOLOGIA",
-    "imagen": "https://drive.google.com/uc?id=1c006E6BiIX2QBqnUL0RmIeiHqrMXcfhI",
-    "estado": "CON STOCK",
-    "estadoCodigo": 1,
-    "stock": 2
   },
   {
     "codigo": "229",
@@ -1205,26 +1235,6 @@
     "precio": 8000,
     "categoria": "COCINA",
     "imagen": "https://drive.google.com/uc?id=1E0CVsNP5KnLG06YLEoROtHZfXYOEH8b5",
-    "estado": "A PEDIDO (de 7 a 10 días)",
-    "estadoCodigo": 3,
-    "stock": 0
-  },
-  {
-    "codigo": "36",
-    "nombre": "DELANTAL DE COCINA TELA TRUCKER",
-    "precio": 11000,
-    "categoria": "COCINA",
-    "imagen": "https://drive.google.com/uc?id=1lNc80yJIIXzjLc_HnGTiQgRyDwdSj5rk",
-    "estado": "ULTIMOS DISPONIBLES",
-    "estadoCodigo": 2,
-    "stock": 5
-  },
-  {
-    "codigo": "1044",
-    "nombre": "SET DE 12 CUBIERTOS ASADEROS DE MADERA",
-    "precio": 42500,
-    "categoria": "COCINA",
-    "imagen": "https://drive.google.com/file/d/1fjT10y33llHLfN9NmC_msRiXB81juzSj/view?usp=drivesdk",
     "estado": "A PEDIDO (de 7 a 10 días)",
     "estadoCodigo": 3,
     "stock": 0
@@ -1620,16 +1630,6 @@
     "stock": 0
   },
   {
-    "codigo": "49",
-    "nombre": "PILAS REDONDAS CR2032 X 5",
-    "precio": 1800,
-    "categoria": "HOGAR",
-    "imagen": "https://drive.google.com/uc?id=1zCGOIOB0lfoXimp8PnEybOl8eR642qw7",
-    "estado": "A PEDIDO (de 7 a 10 días)",
-    "estadoCodigo": 3,
-    "stock": 0
-  },
-  {
     "codigo": "817",
     "nombre": "BOTELLA CUERNO SPACE IFANTIL 500ML",
     "precio": 10000,
@@ -1675,16 +1675,6 @@
     "precio": 18000,
     "categoria": "BOTELLAS Y TERMOS",
     "imagen": "https://drive.google.com/uc?id=1PZwW7y6EwXJh8UEM9FnsGqPQupnnw4fe",
-    "estado": "A PEDIDO (de 7 a 10 días)",
-    "estadoCodigo": 3,
-    "stock": 0
-  },
-  {
-    "codigo": "465",
-    "nombre": "VASO TÉRMICO ACERO INOXIDABLE SUONO 1200ML",
-    "precio": 28000,
-    "categoria": "BOTELLAS Y TERMOS",
-    "imagen": "https://drive.google.com/uc?id=1Pt5iiOmiO9cO7ObdQRO1VXxx2XfxQAkX",
     "estado": "A PEDIDO (de 7 a 10 días)",
     "estadoCodigo": 3,
     "stock": 0
@@ -1745,16 +1735,6 @@
     "precio": 33000,
     "categoria": "HOGAR",
     "imagen": "https://drive.google.com/uc?id=1wwaBWdr659-2riW4o7wRAUOKH4CPeObW",
-    "estado": "A PEDIDO (de 7 a 10 días)",
-    "estadoCodigo": 3,
-    "stock": 0
-  },
-  {
-    "codigo": "1043",
-    "nombre": "SELLADORA DE BOLSAS AL VACIO RECARGABLE",
-    "precio": 18000,
-    "categoria": "HERRAMIENTAS",
-    "imagen": "https://drive.google.com/file/d/1C8mGhhcjk5yIbsR67pUTjcX9mGNArRMO/view?usp=drivesdk",
     "estado": "A PEDIDO (de 7 a 10 días)",
     "estadoCodigo": 3,
     "stock": 0
@@ -1870,13 +1850,13 @@
     "stock": 0
   },
   {
-    "codigo": "812",
-    "nombre": "BANDERA DE ARGENTINA 90X60 cm",
-    "precio": 0,
-    "categoria": "JUGUETERIA",
-    "imagen": "https://drive.google.com/file/d/18cSxFvjvV9e_M55Asior65UjvvpMnr7E/view?usp=drivesdk",
+    "codigo": "55",
+    "nombre": "HUMIDIFICADOR 036/041",
+    "precio": 12800,
+    "categoria": "ILUMINACION",
+    "imagen": "https://drive.google.com/uc?id=1EWo66EHn9vFoT6yowfHx4EgqHqzqZC-5",
     "estado": "CON STOCK",
-    "estadoCodigo": 6,
-    "stock": 6
+    "estadoCodigo": 1,
+    "stock": 2
   }
 ]
